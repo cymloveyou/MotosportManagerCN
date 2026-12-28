@@ -4,6 +4,31 @@
 
 ---
 
+## 未发布（2026-12-28）
+
+截图反馈的界面术语修订，共修改 **71 条 / 66 条独立文本**。
+
+**界面与术语**
+
+- 轮胎：`Slicks`→光头胎、`Wets`→雨胎。
+- 比赛数据：`Sectors/Sector`→计时段、`Stops`→进站次数、`Leader`→领先者、
+  `Form` 系列统一为状态（`Driver Form`→车手状态、`In Form`→状态正佳、
+  `Bad Form`→状态低迷等）。
+- 图表与筛选：`Lap Charts`→分圈图表、`Lap Slider`→圈数滑块、
+  `Gap To Leader (Graph)`→与领先者差距（图）、`Track Water`→赛道积水、
+  `Track Rubber`→赛道橡胶、`Rank`→排名。
+- 进站与目标：`Pitlane Time`→维修区通道用时、`Mini Tyre History`→轮胎记录简表、
+  `Paused`→已暂停、`Breakdown`→耗时明细/明细、`Off Target`→偏离目标、
+  `On Target`→符合目标、`Sponsor Objective`→赞助商目标。
+- 其他：`Create New Team`→创建新车队，并重写创建车队说明、进站人数规则说明等长句。
+
+**源码**
+
+- 同步更新 `trans/zh_cache.jsonl`（66 条译文）与 `tools/glossary.py`
+  （2 条按词条 ID 覆盖的 `Breakdown` 译文，区分进站耗时明细与一般数据明细）。
+
+---
+
 ## v1.01（2026-12-28）
 
 术语审查与显示修正，累计修改 **921 条**本地化词条（873 条独立文本）。

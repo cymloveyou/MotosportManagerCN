@@ -565,9 +565,9 @@
 {"k": "\"I feel like I could take on the world!\"|a70ab607daec14a703ac6cdbdd5fdd1b", "v": "“我觉得我可以挑战这个世界！”"}
 {"k": "Rogue in the Zone|242f4f98fe3694b87c4b68a3f7eb8aa0", "v": "区域中的流氓"}
 {"k": "\"I need silence to work my magic!\"|82aec878087f5d7001bdf2e8a566678f", "v": "“我需要安静来施展魔法！”"}
-{"k": "In Form|01a5e4fceedfedb4a72b7cfeaa6af758", "v": "形式"}
+{"k": "In Form|01a5e4fceedfedb4a72b7cfeaa6af758", "v": "状态正佳"}
 {"k": "\"I feel like today is going to be a good day!\"|037027abb48f2161de2934059f1a81a9", "v": "“我觉得今天会是个好日子！”"}
-{"k": "Bad Form|e3d17a3166fc18fc177c30d1184728e6", "v": "糟糕的形式"}
+{"k": "Bad Form|e3d17a3166fc18fc177c30d1184728e6", "v": "状态低迷"}
 {"k": "\"I'm not feeling it at the moment…\"|fad7a11ed5157531d817db4b30c74e28", "v": "“我现在没感觉……”"}
 {"k": "Iron Man|6fed1645bebbf49f15671903a8a2e6da", "v": "钢铁侠"}
 {"k": "\"I feel like I could drive for years!\"|6a2c8f25da28adadd81521aa3a01d15e", "v": "“我觉得我可以开车好几年！”"}
@@ -1081,9 +1081,9 @@
 {"k": "Confidence|880e4be2c2478164fa55ef152bb56522", "v": "信心"}
 {"k": "Driver Relationships|50f2ae6b645df954e556848aa2565074", "v": "动因关系"}
 {"k": "Popularity|e22269bb51f9f2394e148716babbafbb", "v": "人气"}
-{"k": "Championship Form|c78a67d548524433b465468af7684ec6", "v": "锦标赛表格"}
+{"k": "Championship Form|c78a67d548524433b465468af7684ec6", "v": "锦标赛状态"}
 {"k": "Career|99e732def3601275db892c84fb85a0c3", "v": "职业生涯"}
-{"k": "Average Career Form|588b511dbe2764957131598fba41bc93", "v": "平均职业表"}
+{"k": "Average Career Form|588b511dbe2764957131598fba41bc93", "v": "生涯平均状态"}
 {"k": "The Chairman|f9bdb860b0a9f1a31fff15464c06cd3f", "v": "主席"}
 {"k": "The boss! The chairman is ultimately responsible for your fate as a manager. You need to work with the chairman to do a few things: agree the budgets for the season, and to agree your wages. \n\nPatience: This defines how likely a chairman is to fire you!\n\nMoney Management: This shows how tight the chairman keeps the purse-strings. A more generous chairman will go easier on you over matters of budget. |16724d2cf0d38a912d5b147e795545cc", "v": "老大啊！作为经理，董事长最终要对您的命运负责。您需要与董事长合作完成几件事：就本季度的预算达成一致，并就您的工资达成一致。\n\n耐心：这定义了董事长解雇您的可能性有多大！\n\n理财：这显示了董事长的理财能力有多强。一个更慷慨的董事长会在预算问题上对您更宽容。"}
 {"k": "Your Relationship|a9c40382b4034275b3bd8e81b400a2c3", "v": "你们的关系"}
@@ -1560,7 +1560,7 @@
 {"k": "Loyalty|7daa03b8d1b50ed89ceca72bd5620d97", "v": "忠诚"}
 {"k": "Personal Fortune|0710c3fcef7bdb68db130b48e5c1567f", "v": "个人财富"}
 {"k": "Banked|8576c7a4bd8f85f0ea17ae9b14310a0f", "v": "库存"}
-{"k": "Create New Team|47600ae096b8bc0a6485b3575f1d718d", "v": "创建新团队"}
+{"k": "Create New Team|47600ae096b8bc0a6485b3575f1d718d", "v": "创建新车队"}
 {"k": "Investments|58b5a31d0fe1c8f8bb513b2d78aed40d", "v": "投资"}
 {"k": "Invest|60a29a01ba7a2bcce2c6181ceea367d6", "v": "投资"}
 {"k": "In Team|0ddf199459aa8d7ce7d628e3735a7fe2", "v": "在团队"}
@@ -2565,7 +2565,7 @@
 {"k": "Teammate Comparison|2f2296826ffa6f7fffb4052abbed3c3d", "v": "队友比较"}
 {"k": "Out Raced|9743ab82d83bb54a31437316046a201c", "v": "淘汰赛"}
 {"k": "Out Qualified|e9bc243fb0035c84bef0fc3d0cf1e583", "v": "排位赛失利"}
-{"k": "Season Form|94111a68e61a8f66b20ec88058a023d1", "v": "季节形式"}
+{"k": "Season Form|94111a68e61a8f66b20ec88058a023d1", "v": "赛季状态"}
 {"k": "Contract Details|b40f3d8bf733336e0f66eea2a56f7a8a", "v": "合同细节"}
 {"k": "Yearly Cost|2a60cb7ab72d60383604b78c7cda27e5", "v": "年度费用"}
 {"k": "Fire|bd2b7e5f85a6ea65065c4ebc6d7c95bb", "v": "火"}
@@ -2639,7 +2639,7 @@
 {"k": "Relationship With Mechanic|36c7d55e04b361fcdf8533dff7a8073d", "v": "与机械师的关系"}
 {"k": "Staff Negotiations|c73f1157cd2146fa77a3a1c6c038ec9f", "v": "员工谈判"}
 {"k": "Marketability:|7687b9359a64ba38341fb2fbb07c2030", "v": "市场性："}
-{"k": "Breakdown|15f2edbc1c359d13a40f962a24c058f8", "v": "击穿"}
+{"k": "Breakdown|15f2edbc1c359d13a40f962a24c058f8", "v": "耗时明细"}
 {"k": "Team Marketability:|69c8a2acb1c9506554cee71bf4d98b65", "v": "团队营销能力："}
 {"k": "Sponsor Appeal level:|02f80c1f441762428c614290add5d0a8", "v": "申办者上诉级别："}
 {"k": "Sponsorship Offers|e293145381b07cc068535e586b00787f", "v": "赞助优惠"}
@@ -2782,10 +2782,10 @@
 {"k": "Risk:|ec316ccad05b9ac5c3e07d0f1007ab0d", "v": "风险："}
 {"k": "Soft tyres give the best overall grip, but will wear quickly.|bbf606050a18cf3d2a390b994b72b7a7", "v": "软胎的整体抓地力最好，但磨损很快。"}
 {"k": "Practice Bonus|7bbb0c2be9abf37a3f12b5488e6d0561", "v": "练习奖金"}
-{"k": "Total Estimated Pitstop Time|bdb6d8b28f5c77eb929a0c0383e011cf", "v": "预计进站总时间"}
-{"k": "Slicks:|1cce1c1ffd759b6c03aa01fe3d6ddbbd", "v": "切片："}
+{"k": "Total Estimated Pitstop Time|bdb6d8b28f5c77eb929a0c0383e011cf", "v": "预计进站总耗时"}
+{"k": "Slicks:|1cce1c1ffd759b6c03aa01fe3d6ddbbd", "v": "光头胎："}
 {"k": "Intermediates:|bbd449d94c8a3d599bb73f1f48f174c8", "v": "半雨胎："}
-{"k": "Wets:|27a941122d9bd5a2a7c0da484e617a94", "v": "韦茨："}
+{"k": "Wets:|27a941122d9bd5a2a7c0da484e617a94", "v": "雨胎："}
 {"k": "Time:|421b12365f86ff59c88ff2c21cf53a2b", "v": "时间："}
 {"k": "Relationship with Mechanic|b64b747c104281d8edffc1fbf648a2cb", "v": "与机修工的关系"}
 {"k": "Looking for new staff?|d9560b6b6bdfaf5cca1e1ffd657dda5c", "v": "寻找新员工？"}
@@ -2800,7 +2800,7 @@
 {"k": "Drivers' stats fluctuate throughout their career.|9232837326a2ad3937b13106e604ed3f", "v": "车手的数据在他们的职业生涯中不断波动。"}
 {"k": "Event|a4ecfc70574394990cf17bd83df499f7", "v": "事件"}
 {"k": "Last 5 Races|2d3798e1a3fbd75bbb9955f0d287a765", "v": "最后5场比赛"}
-{"k": "Driver Form|a459436fe84cd0ddbb97fc370c0a77eb", "v": "驱动程序表单"}
+{"k": "Driver Form|a459436fe84cd0ddbb97fc370c0a77eb", "v": "车手状态"}
 {"k": "Championship|c28fec8091d0f47f8732bbda2e4cd578", "v": "冠军"}
 {"k": "Track Confidence|cb72674ad6d3f3f7aa5e0d8056679040", "v": "跟踪可信度"}
 {"k": "Driver Traits|8441afd8f435eed930665d44469356b3", "v": "驱动因素特征"}
@@ -2808,7 +2808,7 @@
 {"k": "Renew Contact|1a4bc8cb88a27da57f4c596af1286de0", "v": "续订联系人"}
 {"k": "Cost to Break Contract|7c9fbfd9eaa9e972bb641c408dfd4f42", "v": "违约成本"}
 {"k": "Cost Per Race|9eab521f110ec905ba610928f360949d", "v": "每场比赛的成本"}
-{"k": "Breakdown of Budgets for the Season|d13202502cd361c4dd694cb8665132ad", "v": "季度预算明细"}
+{"k": "Breakdown of Budgets for the Season|d13202502cd361c4dd694cb8665132ad", "v": "赛季预算明细"}
 {"k": "Available Budget|339ffa12fbadc7fe642d66f2bee04605", "v": "可用预算"}
 {"k": "Income (Cost) Per Race |ec7bfe56502180050c41ce27c083d3f8", "v": "每场比赛的收入（成本）"}
 {"k": "Per Race |7790c23451da1327decab073ef431951", "v": "每场比赛"}
@@ -2816,7 +2816,7 @@
 {"k": "Set Budget of Next Year's Car|1d4184565c140cbe86adc6e8dd8f898a", "v": "设置下一年度的汽车预算"}
 {"k": "Track Temp|cf4d7172d0e4c66455578c2818dcbe62", "v": "轨道温度"}
 {"k": "Water on Track|81a2bf36e8327cfef1dbc6b8d54584c6", "v": "赛道积水"}
-{"k": "Rubber on Track|b3486b77f1ec03f3f9ab1f3d452e89d8", "v": "履带上的橡胶"}
+{"k": "Rubber on Track|b3486b77f1ec03f3f9ab1f3d452e89d8", "v": "赛道橡胶"}
 {"k": "Renew Contract|c05731e4c21f650e0af8abd49b5efbee", "v": "续签合同"}
 {"k": "Promote Reserve Driver|ce0060508943381828e2d13a4d3375f0", "v": "提拔储备车手"}
 {"k": "Find Driver|f037aa6d62ffb2862d54773736f29424", "v": "查找驱动程序"}
@@ -3066,7 +3066,7 @@
 {"k": "Music Volume|39ffbe865780355a3e4eeb3fcdb66dab", "v": "音乐音量"}
 {"k": "Current Balance:|473e7f9e05eff2aa94bc36661aa12fa0", "v": "当前余额："}
 {"k": "Total:|66c4c5112f455a19afde47829df363fa", "v": "总计："}
-{"k": "Financial Breakdown|a22150525c406e5e8a99ff7acef16581", "v": "财务细分"}
+{"k": "Financial Breakdown|a22150525c406e5e8a99ff7acef16581", "v": "财务明细"}
 {"k": "All Transactions|0862519fafe4be7813213bc1ce852e97", "v": "所有交易"}
 {"k": "Confirm and Continue|5386568f5ca38437082a31a043abbaae", "v": "确认并继续"}
 {"k": "Total Income (Expense)|69a73852b88b500e24f35cc0cbbc779e", "v": "总收入（美元）"}
@@ -3082,7 +3082,7 @@
 {"k": "Abstain|dc0126b298c03660300c1d3dd70649ef", "v": "弃权"}
 {"k": "Vote For|4f8dea0c4fcae196c36f8fbd04369ed6", "v": "投选"}
 {"k": "GMA President|a3abc3ee960d1858a527cc31c0034e8a", "v": "GMA主席"}
-{"k": "Post Race Breakdown|18ffd1c88d0a83437931547d0e0bfa16", "v": "比赛后细分"}
+{"k": "Post Race Breakdown|18ffd1c88d0a83437931547d0e0bfa16", "v": "赛后明细"}
 {"k": "Stat Adjustments|0082d9d0fd7a307af7c82453b5939533", "v": "统计调整"}
 {"k": "Chemistry with Mechanic|63df0e33bf06ea377eda5b9b1c3680ba", "v": "机械化学"}
 {"k": "Expected Result|538047529747c0dd62211a51b821db5e", "v": "预期结果"}
@@ -3104,7 +3104,7 @@
 {"k": "Tyre and Pit Strategy|1232798b46ef605e56e9ae4bb5855c3d", "v": "轮胎与进站策略"}
 {"k": "Race Start|3713bf83dcdd2ffa6e89cca45f833b08", "v": "比赛开始"}
 {"k": "Race End|5e6da966610a62eeed0b40f4707190f2", "v": "比赛结束"}
-{"k": "Stops|b235ac2b08c2bef02ac663a4c695cbbd", "v": "停止"}
+{"k": "Stops|b235ac2b08c2bef02ac663a4c695cbbd", "v": "进站次数"}
 {"k": "Ultra Softs|40e2bba56e92e4b37ba6845a7c11b814", "v": "超软"}
 {"k": "Super Softs|51bb783f0fe9984ec1bc49e179c1aa7c", "v": "超级柔软"}
 {"k": "Softs|4ef53d6897bffb4f071602947b9181e3", "v": "软商品"}
@@ -3136,7 +3136,7 @@
 {"k": "Track Details|3cc3518d8c1205267e4c528fecebfe52", "v": "追踪详细数据"}
 {"k": "Track Info|8883e60cb5df3c64b14c6a99d8a9ba2b", "v": "轨道信息"}
 {"k": "Tyres Available|3741e5a3528d3e0487cf4ba4b21c3f12", "v": "可用轮胎"}
-{"k": "Gap To Leader|94d71e82fe8bfd0b54b9674d952e589b", "v": "与引线的间隙"}
+{"k": "Gap To Leader|94d71e82fe8bfd0b54b9674d952e589b", "v": "与领先者差距"}
 {"k": "Disappointed|e9b27a5219ce17928c485d15c574fe5a", "v": "失望"}
 {"k": "Edit Appearance|cb091f99f4161c12771557d159aeeef5", "v": "编辑外观"}
 {"k": "Season Objective - Teams' Championship|c9931b39fba41b2e5c63e3afd0dda491", "v": "赛季目标-球队冠军"}
@@ -3216,7 +3216,7 @@
 {"k": "Mechanic Bonuses|a829d4dc125d1e5c849219d2016e5366", "v": "机械奖励"}
 {"k": "Available when setting up team for Qualifying and Race.|2ad30f897b41864af72370aaec3d796c", "v": "在为排位赛和比赛设置团队时可用。"}
 {"k": "Contract Expires|648dbffda5a837da4840aed39981cd60", "v": "合同到期"}
-{"k": "Form|d359c6df99b25183d81f7d728b71de0e", "v": "形式"}
+{"k": "Form|d359c6df99b25183d81f7d728b71de0e", "v": "状态"}
 {"k": "Enter Forename…|8745c38b3ba3ea5526ee7b8fb77a6552", "v": "输入名字."}
 {"k": "Enter Surname…|7e1fb6175a3d28d5e51f8446886ac60d", "v": "输入姓氏."}
 {"k": "Outcome|cf73bd583f5ed553b755364fdbb932ce", "v": "结果"}
@@ -3409,9 +3409,9 @@
 {"k": "Last 3 Races|4f0ae6b32ebc627c2dfd5f9bc0630fc8", "v": "最后3场比赛"}
 {"k": "Last Lap|2fe69d256075a5219ffc2f400cc36b3b", "v": "最后一圈"}
 {"k": "Send out|76c8a9171ecc22d43a203ec06ae368d4", "v": "发出"}
-{"k": "Leader|5158a250e30f1fb4415d86ded2c8e0c5", "v": "领导人"}
+{"k": "Leader|5158a250e30f1fb4415d86ded2c8e0c5", "v": "领先者"}
 {"k": "Last|d55b30607c2a9a2616347d6edb789f6b", "v": "最后"}
-{"k": "Paused|e99180abf47a8b3a856e0bcb2656990a", "v": "停顿"}
+{"k": "Paused|e99180abf47a8b3a856e0bcb2656990a", "v": "已暂停"}
 {"k": "Refuel|b5ed669f78774e2ac6b32abb0c526f38", "v": "加油"}
 {"k": "Repairing:|727a7d2613aedb1f1277144faeb3bf3b", "v": "修复："}
 {"k": "Exit Position|1416a353d72601bfaee57e39ac906b1e", "v": "出口位置"}
@@ -3440,7 +3440,7 @@
 {"k": "Qualifying Ending|8f223e66171ce558acd9e54e5933632f", "v": "排位赛结束"}
 {"k": "Race Ending|642c0ebc5e5c18d0690a501ead0adbd2", "v": "比赛结束"}
 {"k": "Fastest|90fd7fdf6f41406a75e5265b9583bb4e", "v": "最快"}
-{"k": "Off Target|3e57f77a85aa8896be70dd70cf344a2f", "v": "脱靶"}
+{"k": "Off Target|3e57f77a85aa8896be70dd70cf344a2f", "v": "偏离目标"}
 {"k": "Making some strategic choices before the race starts could give you an edge in the first few corners.|e818913332d146db28385b606313f540", "v": "在比赛开始前做出一些战略性的选择可以让你在前几个弯道中占据优势。"}
 {"k": "Fired Up!|0d49947acd78e76c43f1edb002be9a21", "v": "第1035章火了！"}
 {"k": "Built:|97b7a9ee9ea994b67edc1fd5d75bd331", "v": "建造："}
@@ -3449,9 +3449,9 @@
 {"k": "Safety Car:|cd52f2c61771ddf7a7b63ac8945c6266", "v": "安全车："}
 {"k": "History:|c0bdaf5867f2ac7af234e84e930275fd", "v": "历史记录："}
 {"k": "Track Layout:|a7f155f92d168a91b54c927396716de1", "v": "轨道布局："}
-{"k": "Lap Distance:|a382dd6582a90057aa6076d2199427ba", "v": "搭接距离："}
+{"k": "Lap Distance:|a382dd6582a90057aa6076d2199427ba", "v": "单圈距离："}
 {"k": "Length|ba2a9c6c8c77e03f83ef8bf543612275", "v": "长度"}
-{"k": "Lap Length|8f8c25e5b35913be43edd03a2726546d", "v": "搭接长度"}
+{"k": "Lap Length|8f8c25e5b35913be43edd03a2726546d", "v": "单圈长度"}
 {"k": "Race Distance:|48ba0d2fdb5fa12b60568c278ea5ca50", "v": "比赛距离："}
 {"k": "Corners:|c32f27d50d5343a76138f1eb9291bddb", "v": "角落："}
 {"k": "Longest Straight:|bac6424671203dbbf3ee82d0838b0f2b", "v": "最长直型："}
@@ -3605,7 +3605,7 @@
 {"k": "Perfect Your Strategy|a69f642b596f1c7aa4768be513e0d325", "v": "完善您的战略"}
 {"k": "Practice, Qualifying and Race|b51d626521f16cea93bf06148d9c4ab8", "v": "练习、排位赛和正赛"}
 {"k": "{PlayerTargetPosition} or above|0da8b032224c62b189728b3f3209641f", "v": "{PlayerTargetPosition}或以上"}
-{"k": "On Target|587e502d4cba6c6cf935dc82332f1e9a", "v": "对目标"}
+{"k": "On Target|587e502d4cba6c6cf935dc82332f1e9a", "v": "符合目标"}
 {"k": "Below Target|47ab5346afebdfd3719e456a0b47007d", "v": "低于目标"}
 {"k": "In championship|688e6d46cc42637fbcc124b335bf3d0e", "v": "在冠军"}
 {"k": "Next Race in|43f6a223a1e09e4e6b2f33b93152a59b", "v": "下一场比赛"}
@@ -3642,7 +3642,7 @@
 {"k": "Breakdown of Driver Budget|0f935592908ad6b2971fc404863ff3e7", "v": "司机预算细目"}
 {"k": "These are the currently active rules. Be sure to check out next season's rules to see if anything is going to change!|2276116b88feb6e4c56b0a7567319d55", "v": "这些是当前有效的规则。请务必查看下一季的规则，看看是否有任何变化!"}
 {"k": "Projected morale change|8b9a2f6c135d06fbd5d7973572ca4e91", "v": "预计士气变化"}
-{"k": "Total Estimated Pitstop Time Breakdown|e9797ea055ddfe4cba6caf2c5810ea50", "v": "预计进站总时间细目"}
+{"k": "Total Estimated Pitstop Time Breakdown|e9797ea055ddfe4cba6caf2c5810ea50", "v": "预计进站总耗时明细"}
 {"k": "Track Conditions|3027c6d9d6c2de9ac5c275c0ae3f7f67", "v": "轨道条件"}
 {"k": "Poor|0e94d01753f69bda9b5060a18994540d", "v": "贫困"}
 {"k": "No Messages|dc6f5530ef9cd1a00a04e58fb8f50588", "v": "没有消息"}
@@ -4036,8 +4036,8 @@
 {"k": "Unlocked on third iteration of design|fe01bf849d56337e06cc094638ed4ec4", "v": "在第三次设计迭代时解锁"}
 {"k": "Unlocked on fourth iteration of design|ed5c48ecbf764088d93231a1a1dbfe5b", "v": "在第四次设计迭代时解锁"}
 {"k": "Unlocked on fifth iteration of design|42c816cc9af936ceb7ea197f7043b04e", "v": "在设计的第五次迭代时解锁"}
-{"k": "Performance Breakdown|dad5ae021d0707dddaeafceb4d96134a", "v": "性能故障"}
-{"k": "Reliability Breakdown|a5dcbd8e2e06d2b0e487bb6f9ce148b2", "v": "可靠性分解"}
+{"k": "Performance Breakdown|dad5ae021d0707dddaeafceb4d96134a", "v": "性能明细"}
+{"k": "Reliability Breakdown|a5dcbd8e2e06d2b0e487bb6f9ce148b2", "v": "可靠性明细"}
 {"k": "Cost Breakdown|a869f4293300bdbeaa5627fa1ef4a0c8", "v": "费用细目"}
 {"k": "Design Time Breakdown|e1a519087436aff1e562a0a74062258e", "v": "设计时间细分"}
 {"k": "+ {Number} from Base|a8df0c96fa4d4c4152178ddd9d9c9e3c", "v": "+ {Number}来自基底"}
@@ -4339,9 +4339,9 @@
 {"k": "Optimum Balance:|6c64efb0ae75d826b0c4740c637471e6", "v": "最佳平衡："}
 {"k": "Optimal Scenario|1a5f7278c0498566475c0dc0665b5a33", "v": "最佳方案"}
 {"k": "Stat values increase or decrease depending on the outcome of the race and your driver's improvement rate. Once a driver has reached their maximum potential, stats will no longer increase and will slowly begin to decline.|def5d45fa9eaa89b1df9a11475a41f43", "v": "属性值的增加或减少取决于比赛的结果和车手的进步速度。一旦车手达到了最大潜力，属性值将不再增加，并将开始缓慢下降。"}
-{"k": "Per Race Breakdown with Bonuses|d482eefd39d67fcaf8276d838b030da9", "v": "每场比赛细分与奖金"}
-{"k": "Per Race Breakdown without Bonuses|1fbce7b938686e563edea4ec87f21d62", "v": "每种族细分没有奖金"}
-{"k": "Pitstop Error Chance Breakdown|b663dcf7863a95e50b0ef01b6226c9bc", "v": "进站错误机会细分"}
+{"k": "Per Race Breakdown with Bonuses|d482eefd39d67fcaf8276d838b030da9", "v": "每场比赛明细（含奖金）"}
+{"k": "Per Race Breakdown without Bonuses|1fbce7b938686e563edea4ec87f21d62", "v": "每场比赛明细（不含奖金）"}
+{"k": "Pitstop Error Chance Breakdown|b663dcf7863a95e50b0ef01b6226c9bc", "v": "进站失误概率明细"}
 {"k": "A|7fc56270e7a70fa81a5935b72eacbe29", "v": "一"}
 {"k": "I|dd7536794b63bf90eccfd37f9b147d7f", "v": "我"}
 {"k": "T|b9ece18c950afbfa6b0fdbfa4ff731d3", "v": "不"}
@@ -4499,8 +4499,8 @@
 {"k": "{Number} Places|16367850d2a6f4a00e2eda425fb1fb8c", "v": "{Number}地方"}
 {"k": "Low Fuel|efbb56383e492c0cd64ce846275933d5", "v": "低燃料"}
 {"k": "Excess Fuel|ed07eee1902960a65a1ef6bffebee928", "v": "过量燃料"}
-{"k": "Unlimited Pit Crews - Jobs happen simultaneously|48b151eca622cc70801a041edf35741e", "v": "无限维修工-作业同时发生"}
-{"k": "Small Pit Crews - Jobs happen one after the other|44520cbd4acae00985a5fe08cbf60f77", "v": "小型维修工-工作一个接一个"}
+{"k": "Unlimited Pit Crews - Jobs happen simultaneously|48b151eca622cc70801a041edf35741e", "v": "进站人数不限——可同时作业"}
+{"k": "Small Pit Crews - Jobs happen one after the other|44520cbd4acae00985a5fe08cbf60f77", "v": "进站人数少——多项作业依次进行"}
 {"k": "3D Race Events|c6f1ecc2618e4eccfefcf28ebb8fc230", "v": "3D赛事"}
 {"k": "Turning this option off means that race events will run in a top-down 2D view, with the cars being replaced by dots. This makes the game run <b>much faster</b> during race events.|a5fa5c9b7c4050c32c8a38748fb3c1ef", "v": "关闭此选项意味着比赛事件将在自上而下的2D视图中运行，汽车将被替换为点。这将使游戏在比赛事件中运行<b>快得多</b>。"}
 {"k": "AI Part Development Difficulty|44d23cf7027bfa733de1ea1c6f51e461", "v": "AI部件开发难度"}
@@ -4603,7 +4603,7 @@
 {"k": "Choose a Team|2d3e9da02cafcbd920fa16b05811de8e", "v": "选择团队"}
 {"k": "Create a New Team|2f13faf11155ea9ceea7be254e029044", "v": "创建新的团队"}
 {"k": "Choose Team|4902c53b77af0403ced4a6c085a2c28e", "v": "选择Team"}
-{"k": "Take the reins at one of the existing teams in the world of motorsport.|c1b1578ff59891e4cd15a29298cb18f3", "v": "在赛车运动的世界现有的团队之一的缰绳。"}
+{"k": "Take the reins at one of the existing teams in the world of motorsport.|c1b1578ff59891e4cd15a29298cb18f3", "v": "执掌赛车运动世界中的一支现有车队。"}
 {"k": "Create Team|44854196e338490b80b965378d886bf6", "v": "创建团队"}
 {"k": "Build a completely new team from the ground up.|9f79217502ad9e4e314dde151e757562", "v": "从头开始建立一个全新的团队。"}
 {"k": "You already own this content|f37fca695905ad253ca286ac4462e271", "v": "您已拥有此内容"}
@@ -4611,7 +4611,7 @@
 {"k": "A new management experience|6c6e4dc81e5671322c8e7422f8447a20", "v": "新的管理经验"}
 {"k": "With different cars, hybrid power, and all-new teams and drivers, this category offers a fresh challenge.|f5babe4eaaf867c24f3ab6ea2d9b4eac", "v": "随着不同的汽车，混合动力，以及全新的团队和车手，这一类别提供了一个新的挑战。"}
 {"k": "Put together your own race team|4f15460540ceab6e954471251e0bd7c8", "v": "组建自己的赛车队"}
-{"k": "The logo, the colours, the name... create and then bring your team through the ranks.|f4c187f2fa9277f775ceb57dc8ce9480", "v": "标志，颜色，名称.创建，然后把你的团队通过行列。"}
+{"k": "The logo, the colours, the name... create and then bring your team through the ranks.|f4c187f2fa9277f775ceb57dc8ce9480", "v": "设计队徽、配色和名称，创建车队，然后带领车队一路晋级。"}
 {"k": "Customise the look of your car|79b0a834de29194bfd452e71583f6964", "v": "定制您的汽车外观"}
 {"k": "12 unique new liveries available to choose from.|629ba3c4dfdebb39c6cfa1a5c1b19942", "v": "12种独特的新制服可供选择。"}
 {"k": "Change it up|2993d4a4fe323a242a60be8a6feae2f4", "v": "改变它"}
@@ -4657,10 +4657,10 @@
 {"k": "Propose Rule|c2999f835c3a4434e82f9d251d026995", "v": "建议规则"}
 {"k": "Add Track|5a475254029163007c6545fa033d3fc9", "v": "添加曲目"}
 {"k": "Add Track Layout|2ad5a9bac79f3144ab8d4b427872ca9d", "v": "添加轨道布局"}
-{"k": "Remove Track|5e86f95b28a8666f21f8fb1cbb614b40", "v": "拆下履带"}
+{"k": "Remove Track|5e86f95b28a8666f21f8fb1cbb614b40", "v": "移除赛道"}
 {"k": "Remove Track Layout|4ef050b2f0b497cbe5e7595734fa2f8b", "v": "移除轨道布局"}
 {"k": "Change Track Layout|cf2f241f5fcbbce82148af923d743f5f", "v": "更改轨道布局"}
-{"k": "Change Track|99838c7a2e354a3009b4c32eee4b80fa", "v": "变化轨迹"}
+{"k": "Change Track|99838c7a2e354a3009b4c32eee4b80fa", "v": "更改赛道"}
 {"k": "Track will change its current layout to a new one, impacting some of the track characteristics|db4f075ac27169d573ab1c5ec1d29522", "v": "轨道将其当前布局更改为新布局，从而影响轨道的某些特征"}
 {"k": "Replace Track with a new track, taking its place in the calendar for next season.|44f7c9d356db2560c99084707af7867d", "v": "将Track替换为新的赛道，在下一季的日历中占据它的位置。"}
 {"k": "The new layout will be added to next season's calendar.|1d6a28d403997569b76bb606f4e9fa04", "v": "新的布局将添加到下一季的日历。"}
@@ -4808,14 +4808,14 @@
 {"k": "Sucessfully loaded the setup|2fab5de90df43fc21b81ae7e90d8b461", "v": "已成功载入调校"}
 {"k": "Setup Saved|5d8119a9120ea09b0ce547960dd67d3d", "v": "调校已保存"}
 {"k": "Sucessfully saved the setup|e8c7e244911e143804713350de9ee0e0", "v": "已成功保存调校"}
-{"k": "Lap Charts|6c49cf1efa7672df3dfcb6aff8f37ac5", "v": "搭接图"}
+{"k": "Lap Charts|6c49cf1efa7672df3dfcb6aff8f37ac5", "v": "分圈图表"}
 {"k": "Chart Mode|2f1651b1c0a4855a97fb327a18e3d50d", "v": "图表模式"}
 {"k": "Graph Mode|3c9565781713252faedb6b22498f16ad", "v": "图形模式"}
 {"k": "Compound|26154ea007c65f860de5333a555a56cf", "v": "配方"}
 {"k": "Practice Trim|2331d2dfcf757637b9d0453c0f2a8dbe", "v": "练习修剪"}
 {"k": "Setup Quality|384fb59959bf0a56dffc3b45a5215e0c", "v": "调校质量"}
-{"k": "Track Water|a4fa407c90c17fe206dfd0c0b17eb70c", "v": "跟踪水"}
-{"k": "Track Rubber|3674ec29dadddd154358a91c04d7bbdf", "v": "履带橡胶"}
+{"k": "Track Water|a4fa407c90c17fe206dfd0c0b17eb70c", "v": "赛道积水"}
+{"k": "Track Rubber|3674ec29dadddd154358a91c04d7bbdf", "v": "赛道橡胶"}
 {"k": "Session Events|54a4c89a3057ea275becd20d40bb68b7", "v": "会话事件"}
 {"k": "Driving Style Uptime|bd6a8f7bd2799b11b6e02fa68bbcb0a7", "v": "驾驶风格开启时长"}
 {"k": "Engine Mode Uptime|85252f3512e8e8f3d26460996b52a6a3", "v": "引擎模式开启时长"}
@@ -4828,14 +4828,14 @@
 {"k": "Events|87f9f735a1d36793ceaecd4e47124b63", "v": "事件"}
 {"k": "Flag|c5836008c1649301e29351a55db8f65c", "v": "标志"}
 {"k": "Gap To Ahead|22e58d90a51f85da5869e86a77421491", "v": "与前方的差距"}
-{"k": "Gap To Leader Graph|70de2b844f515cebf09b179f2e93e9ad", "v": "间距到引线图"}
-{"k": "Lap Slider|431f08c3979da99c77f533fcb5167462", "v": "搭接滑块"}
-{"k": "Rank|021da1b20f73dc252361a54d80497ef3", "v": "秩"}
+{"k": "Gap To Leader Graph|70de2b844f515cebf09b179f2e93e9ad", "v": "与领先者差距图"}
+{"k": "Lap Slider|431f08c3979da99c77f533fcb5167462", "v": "圈数滑块"}
+{"k": "Rank|021da1b20f73dc252361a54d80497ef3", "v": "排名"}
 {"k": "Pit Stop History|bfccb31904409caf114e80adafa0a592", "v": "进站记录"}
 {"k": "Pit Stop Crew Size|cdedd50565bd58879dd07ae2ed444e8e", "v": "进站团队人数"}
 {"k": "Players Drivers|889dac3680870d242094d3664c505cd1", "v": "玩家驱动程序"}
 {"k": "Pit Stacking|77a11f444865892e7a972def5766b1fe", "v": "双车排队进站"}
-{"k": "Pitlane Time|7ffc41b2a5003f8d58453e45bde2fe8a", "v": "Pitlane时间"}
+{"k": "Pitlane Time|7ffc41b2a5003f8d58453e45bde2fe8a", "v": "维修区通道用时"}
 {"k": "Strategy Cost|37cb25352306e76438b845b0e4f11864", "v": "战略成本"}
 {"k": "Lap Number|0a772c5c89a73390986b5865e988f732", "v": "圈数"}
 {"k": "Fastest Pitstop|15e660df3d50a436094277c8022c127a", "v": "最快进站"}
@@ -4852,7 +4852,7 @@
 {"k": "Removed|93f07b720ebf7d1246512569761a5804", "v": "移除"}
 {"k": "Live Drivers' Championship Standings (Top 20)|0605102235536b14c8782c10fe612038", "v": "现场车手锦标赛排名（前20名）"}
 {"k": "Live Teams' Championship Standings|f1300353073169ff9f39a1cbf24579a8", "v": "Live Teams' Championship Standings（英语：Live Teams' Championship Standings）"}
-{"k": "Mini Tyre History|caa8ede97bf340fc0f266d986e794441", "v": "迷你轮胎历史"}
+{"k": "Mini Tyre History|caa8ede97bf340fc0f266d986e794441", "v": "轮胎记录简表"}
 {"k": "Warning: You have an injured driver|c52c9520e5282869d1f71c3837ba148c", "v": "警告：你有一个受伤的司机"}
 {"k": "You can leave an injured driver at home to recover. Drivers who stay at home heal faster over race weekends.|f085a61d00fe8400566adbb15a1fac74", "v": "你可以把受伤的车手留在家里恢复。在比赛周末，留在家里的车手恢复得更快。"}
 {"k": "Leave at Home|f1a516f2489710c59f80f6e68538c7c5", "v": "请假在家"}
@@ -4979,8 +4979,8 @@
 {"k": "Flywheel ERS is a large energy store. It lasts longest when used in hybrid mode.|3b8fc92e9e158ce9cedc5ef18b709dba", "v": "飞轮ERS是一个大的能量存储器。它在混合动力模式下使用时持续时间最长。"}
 {"k": "Battery ERS is a large energy store which works best as an all-rounder. It has average charging and discharge times in all situations.|a8db221aa427dfa0c4be6281b51f4ce2", "v": "电池ERS是一个大型的能量存储器，最适合作为一个多面手。它在所有情况下都有平均的充电和放电时间。"}
 {"k": "Supercapacitor ERS is a small energy store with an incredibly fast charge time. It also has good life when using power mode.|b47127c00a4387c3185b603bec6cd135", "v": "超级电容器ERS是一种小型储能器，充电时间快得令人难以置信。在使用电源模式时，它也有很好的寿命。"}
-{"k": "Form: {String}|2a1088297dcceba62ac2605ee6e20a7e", "v": "表单：{String}"}
-{"k": "Expected Form: {String}|7eb3fc19669a1b7e30e97ea87575b8c4", "v": "预期表单：{String}"}
+{"k": "Form: {String}|2a1088297dcceba62ac2605ee6e20a7e", "v": "状态：{String}"}
+{"k": "Expected Form: {String}|7eb3fc19669a1b7e30e97ea87575b8c4", "v": "预期状态：{String}"}
 {"k": "Endurance: {String} mins|09d8ea518dfb11ca81f2d31a57ad4668", "v": "耐力：{String}分钟"}
 {"k": "Loading Data|8fed1dc5f61bb143efac87eb01fc0a33", "v": "加载数据"}
 {"k": "Fire!|f3006632e24bb6bf7264071a7faf49c0", "v": "开火！开火！"}
@@ -4995,7 +4995,7 @@
 {"k": "Super Speed Auto-Pause Options|ff771df1a8c1b8a94f4afcf14621090a", "v": "超高速自动切换选项"}
 {"k": "If any of these options are turned on, the game will automatically slow down and draw your attention to the events selected.|4173b7b085ae90fd032348f382fe4887", "v": "如果这些选项中的任何一个被打开，游戏将自动减速，并将您的注意力吸引到所选的事件上。"}
 {"k": "Waiting for leader to cross finish line|6aca3ecfe3cb6698e3b67ce1ac247c0c", "v": "等待领先者越过终点线"}
-{"k": "Expected Form|408dd98baf97b252d08daa5bd82de828", "v": "期望形式"}
+{"k": "Expected Form|408dd98baf97b252d08daa5bd82de828", "v": "预期状态"}
 {"k": "Pit Crew|69f1896801a3a6ab320727fef8bb712c", "v": "维修站工作人员"}
 {"k": "Optimise your pit stop times and mistake chances.|06cb367cb806bfc6d3ea6ddd5de33475", "v": "优化您的进站时间和出错机会。"}
 {"k": "Reliability Lost: <color=#CC5555>-{Number}</color>|51107d1315392a0d41b81edeb71fa72a", "v": "可靠性丢失：<color=#CC5555>-{Number}</color>"}
@@ -5005,11 +5005,11 @@
 {"k": "Advanced ERS Supplier|ce5a29bb08041bdce6e4fcbb833e2825", "v": "高级ERS供应商"}
 {"k": "Waiting for Leader to Cross Finish Line|fc076e99e1b8a3dae6d009cb96a64814", "v": "等待领先者越过终点线"}
 {"k": "Session Driver Traits|21f1aa629d3a0634fb560c473c24fc84", "v": "会话驱动程序特征"}
-{"k": "Current Form|fd96131070b435ddcd8f7265bf239243", "v": "目前形式"}
-{"k": "Average Session Form|e2d41b04c208007ea0e8f669ae7cd683", "v": "平均会话形式"}
+{"k": "Current Form|fd96131070b435ddcd8f7265bf239243", "v": "当前状态"}
+{"k": "Average Session Form|e2d41b04c208007ea0e8f669ae7cd683", "v": "阶段平均状态"}
 {"k": "No Trait Changes|4b3de9ed892d5ff6022acf91018bc92c", "v": "无性状变化"}
-{"k": "Form measures how well the driver is currently driving. A driver with a form of 10 is driving to the utmost of their ability.|8bef47dc31c06c8dba5ead3c403acf4d", "v": "表格衡量的是驾驶员目前的驾驶水平。表格为10的驾驶员正在尽最大的努力驾驶。"}
-{"k": "Expected Form shows how the driver is currently feeling. This is only an estimate: form can change when the driver enters the car.|45354c98cc4f23d9d1989c40e1f33763", "v": "预期形式显示了驾驶员当前的感受。这只是一个估计：当驾驶员进入汽车时，形式可能会发生变化。"}
+{"k": "Form measures how well the driver is currently driving. A driver with a form of 10 is driving to the utmost of their ability.|8bef47dc31c06c8dba5ead3c403acf4d", "v": "状态衡量的是车手目前的驾驶水平。状态为10的车手正发挥出全部实力。"}
+{"k": "Expected Form shows how the driver is currently feeling. This is only an estimate: form can change when the driver enters the car.|45354c98cc4f23d9d1989c40e1f33763", "v": "预期状态显示车手当前的感受。这只是估算：车手进入赛车后，状态可能会发生变化。"}
 {"k": "With six drivers per team, average lap qualifying and multi-class racing, the epic-length races in this category will put even the most experienced managers to the test.|85d5e42bc7c3d9d7c5982b88cb99c927", "v": "每支车队有六名车手，平均圈速排位赛和多级别比赛，该类别的史诗般的比赛即使是最有经验的经理也将面临考验。"}
 {"k": "Average lap time:|3b47b0a07aed60cbc217cf861bfb3116", "v": "平均圈速："}
 {"k": "Fill Up|870b95c8531845895109cda43556f44e", "v": "填满"}
@@ -5069,10 +5069,10 @@
 {"k": "Auto-Managing Pit Crew|729df69fd5d772d95fe7599f0749b78e", "v": "自动管理进站团队"}
 {"k": "Driver 3|4412eb90a79b646bb7873206f200f5e2", "v": "驱动器3"}
 {"k": "Car Stat Comparisons|d4228e4cb4b2854fd773f4f33151cb9a", "v": "汽车统计比较"}
-{"k": "View Driver's Form|73b87d097c941039ec1018d81285e1a7", "v": "查看驾驶员表格"}
+{"k": "View Driver's Form|73b87d097c941039ec1018d81285e1a7", "v": "查看车手状态"}
 {"k": "Average form this season|d6638a00214885b0e1d770ace90760a3", "v": "本赛季的平均状态"}
-{"k": "{Year} Driver Form|b9d464992c8f1caef3d3fcbe9ff3c544", "v": "{Year}驱动程序表单"}
-{"k": "Overall Form Rating|bd0aab1170f6679695e0adf518b8bbf0", "v": "整体形式评级"}
+{"k": "{Year} Driver Form|b9d464992c8f1caef3d3fcbe9ff3c544", "v": "{Year}车手状态"}
+{"k": "Overall Form Rating|bd0aab1170f6679695e0adf518b8bbf0", "v": "综合状态评级"}
 {"k": "No Driver Selected|a46324ab0bcd5a569b7f152fc0863814", "v": "未选择驱动程序"}
 {"k": "Pit Ranking|8c4f45db1d4d125c1995a5f2de716795", "v": "进站排名"}
 {"k": "Collisions and Crashes|8b5e474f29278ecea60afe94cc19f45c", "v": "碰撞和碰撞"}
@@ -5094,7 +5094,7 @@
 {"k": "Auto Manage Option|5afc1e98d9c9789edfc12b9b40335ff4", "v": "自动管理选项"}
 {"k": "Jacks|255b47db3655de9c4334767900a1d82d", "v": "千斤顶"}
 {"k": "Repair Times|02816f47de064313188ef3b81bb6d188", "v": "维修时间"}
-{"k": "Pitstop Breakdown|8f1bca0d8e4fa39dc358fe1decf296ab", "v": "Pitstop故障"}
+{"k": "Pitstop Breakdown|8f1bca0d8e4fa39dc358fe1decf296ab", "v": "进站耗时明细"}
 {"k": "Average Pitstop Time:|dbb21bcc4276c1c5f724129db956c5aa", "v": "平均进站时间："}
 {"k": "If you choose to repair a part, this is how long it is likely to take.|5e46bc091c415ac63d34941f762ba7bf", "v": "如果您选择修复一个部件，这是可能需要的时间。"}
 {"k": "Open wheel racing is seen by many as the pinnacle of motorsport. The best drivers from around the globe dream of competing in the World Motorsport Championship.|d900f772cafc387a75c369606d593ff7", "v": "开放式赛车被许多人视为赛车运动的巅峰。来自地球仪各地的最佳车手都梦想参加世界赛车锦标赛。"}
@@ -5544,7 +5544,7 @@
 {"k": "I'm furious with them. We needed that to work - it really compromised {InterviewSubject:FirstName}'s race.|a7069c776691a28afedb054fc035ccf6", "v": "我对他们很生气。我们需要这样才能成功-这真的影响了{InterviewSubject:FirstName}的比赛。"}
 {"k": "Look, sometimes mistakes happen. It's not the end of the world - there's a long season left to go. |1e8b5139b438415e76837bbbf9f3450e", "v": "听着，有时候失误是会发生的。这并不是世界末日--还有很长的一个赛季要走。"}
 {"k": "I asked them to push, so I have to take full responsibility. |1075f6f5f69ab6f2d2c41d3db3f6fefd", "v": "我让他们推了，所以我得负全责。"}
-{"k": "Your pit crew made a terrible mistake out there today during a pitstop. Do you have a message for them?|e36086f9b5f293e9c29736cff48239fa", "v": "你的维修工今天在进站犯了一个严重的错误。你有什么要告诉他们的吗？"}
+{"k": "Your pit crew made a terrible mistake out there today during a pitstop. Do you have a message for them?|e36086f9b5f293e9c29736cff48239fa", "v": "你的进站团队今天在进站时犯了一个严重的错误。你有什么要告诉他们的吗？"}
 {"k": "I'm furious with them. We needed that to work - it really compromised the race.|28639a235f147326b224f5b381d29987", "v": "我对他们很生气。我们需要这样才能成功--这真的损害了比赛。"}
 {"k": "<gender^#1PlayerDriver=F>\r\nI hold my hands up, I made some mistakes on the pitwall. She's right to be annoyed.\r\n</gender>\r\n<gender^#1PlayerDriver=M>\r\nI hold my hands up, I made some mistakes on the pitwall. He's right to be annoyed.\r\n</gender>|13e77341d326815e36dc24690eddff84", "v": "<gender^#1PlayerDriver=F>\n举起手来，我在维修区指挥墙犯了一些错误。她生气是对的。\n</gender>\n<gender^#1PlayerDriver=M>\n我举起手来，我在维修区指挥墙犯了一些错误。他生气是对的。\n</gender>"}
 {"k": "<gender^#1PlayerDriver=F>\r\nIt's not quite as clear cut as she's making out. She's not entirely faultless herself.\r\n</gender>\r\n<gender^#1PlayerDriver=M>\r\nIt's not quite as clear cut as he's making out. He's not entirely faultless himself.\r\n</gender>|9743f0578ff173779325f4cc88c7e857", "v": "<gender^#1PlayerDriver=F>\nIt并不像她说的那么清楚。她自己也不是完全没有缺点。\n</gender>\n<gender^#1PlayerDriver=M>\n并不像他说的那么清楚。他自己也不是完全没有缺点。\n</gender>"}
@@ -5627,7 +5627,7 @@
 {"k": "Hearing that should serve as a bit of a wake-up call.|cd91ade529dc53924f7eac47e801f804", "v": "听到这句话应该会给你敲响警钟。"}
 {"k": "It's not as clear-cut as that. They made a costly mistake today, but they also do lots of great work behind the scenes. |091a51f72ddcb3552efb53ad32db2a24", "v": "他们今天犯了一个代价高昂的错误，但他们在幕后也做了很多伟大的工作。"}
 {"k": "That's true - lots of work goes into the car which the public doesn't see. |0a1eead8624e0ecc0c9d4165fcebb7b0", "v": "这是真的--很多工作都是在公众看不到的情况下进行的。"}
-{"k": "Not at all. We're a team, and the pit crew have my full support.|89e48a4e83960e23fe08fb89c8bc4c90", "v": "一点也不。我们是一个团队，我全力支持维修工。"}
+{"k": "Not at all. We're a team, and the pit crew have my full support.|89e48a4e83960e23fe08fb89c8bc4c90", "v": "一点也不。我们是一个团队，我全力支持进站团队。"}
 {"k": "Admirable loyalty, but that might not be the answer that your fans would want to hear. |27ebe21fb1ec4c8fc561ba835664c507", "v": "令人钦佩的忠诚，但这可能不是你的粉丝想听到的答案。"}
 {"k": "Here's hoping they don't lose any faith in your abilities on the pitwall.|46c337cc26d3f6621e67006e75bf7a6f", "v": "希望他们不要对你在维修区指挥墙上的能力失去信心。"}
 {"k": "But today was a costly mistake, one that hurts {PlayerDriver1:Name}.|e45fd6c1fee58d89b89c3cc8c1cbdc10", "v": "但今天是一个代价高昂的错误，伤害了{PlayerDriver1:Name}。"}
@@ -9351,7 +9351,7 @@
 {"k": "I can improve on that time, I'm pretty sure…|b82444a72d7d5d525a53c65e1511f9da", "v": "我可以在这段时间内改进，我很确定..."}
 {"k": "If you let me out again, I'm sure I can do a better lap.|4fc24233ce3ea9b52d308f2c7e2dd8be", "v": "如果你再让我下车，我肯定我能跑得更好。"}
 {"k": "The track is rubbering in, boss… |8f996beb5bce5401e1a258c1581e89e2", "v": "头儿，铁轨在慢慢地移动..."}
-{"k": "Can I go out again? The track rubber is high.|0318305d1edf669862e3d0bce6467a93", "v": "我能再出去吗？履带橡胶太高了。"}
+{"k": "Can I go out again? The track rubber is high.|0318305d1edf669862e3d0bce6467a93", "v": "我能再出去吗？赛道橡胶太多了。"}
 {"k": "I want to do another lap… the track is rubbered in!|eced740985a6145b19d488b0a587de0f", "v": "我想再跑一圈...赛道是用橡胶封好的!"}
 {"k": "The track is looking pretty fast right now… |96db51d0feff1f8849fa35b54af9d37f", "v": "赛道现在看起来相当快..."}
 {"k": "Let me out for another lap, my times will be better with this much rubber down!|b2c9f26d9447c054b0d24e936bc18245", "v": "让我再跑一圈，我的成绩会更好，有这么多的橡胶下来!"}
@@ -9501,7 +9501,7 @@
 {"k": "{Subject:FirstName} here, I'm taking over. Thanks for warming it up for me!|afc36c7d4c8af7e8b8dbfbe9b7345b2b", "v": "{Subject:FirstName}我来接手。谢谢你帮我暖场！"}
 {"k": "Finally! {Subject:FirstName} taking over. I was getting bored waiting!|7e67dd3194db0adc73481a87c475cd19", "v": "终于！{Subject:FirstName}接管了。我等得都快无聊了！"}
 {"k": "Okay here we go! Heading out for my first stint!|6c0b79cae01a98dbce113c4ba6a08139", "v": "好吧，出发！这是我第一段跑圈！"}
-{"k": "This is {Subject:FirstName} taking over, leaving pitlane now.|3b52fa7a3af14e2a180db01853e3662b", "v": "这是{Subject:FirstName}接管，现在离开Pitlane。"}
+{"k": "This is {Subject:FirstName} taking over, leaving pitlane now.|3b52fa7a3af14e2a180db01853e3662b", "v": "现在是{Subject:FirstName}接手，正驶出维修区通道。"}
 {"k": "Okay, {Subject:FirstName} taking over, here we go!|175d802ed48e00ea1111ceaac63319c1", "v": "好的，{Subject:FirstName}接管，开始！"}
 {"k": "{Subject:FirstName} doing a radio check, I'm leaving the pitlane now.|04fc1f95388cfa0d316d4e61198fc3fb", "v": "{Subject:FirstName}电台测试，我现在驶出维修区通道。"}
 {"k": "Radio check. {Subject:FirstName} here. Heading out now.|e33b9350be832a224e8aa4cb0aeed23f", "v": "电台测试。{Subject:FirstName}收到。现在出发。"}
@@ -9806,11 +9806,11 @@
 {"k": "Pitstops|1d2c7502cb071a9beb1e68fe62a85788", "v": "进站"}
 {"k": "History|16d2b386b2034b9488996466aaae0b57", "v": "历史"}
 {"k": "{AmountOfPitstops} stop|532adb09fc5372943a2fc2865acf83b3", "v": "{AmountOfPitstops}停止"}
-{"k": "{AmountOfPitstops} stops|10b85dc4eee3e78c41c17c63eaf2c5e5", "v": "{AmountOfPitstops}停止"}
+{"k": "{AmountOfPitstops} stops|10b85dc4eee3e78c41c17c63eaf2c5e5", "v": "{AmountOfPitstops}次进站"}
 {"k": "Live Drivers' Points|94cd97a1b329cb30dfe8babb893830fb", "v": "现场车手积分"}
 {"k": "Live Teams' Points|fd781b542757454698f6ca3cbb512731", "v": "现场团队积分"}
-{"k": "Sector|eadc185cbe8bcd05a5deaf7b99064d56", "v": "部门"}
-{"k": "Sectors|00a57a23191a71a68724a34c4d0fe911", "v": "部门"}
+{"k": "Sector|eadc185cbe8bcd05a5deaf7b99064d56", "v": "计时段"}
+{"k": "Sectors|00a57a23191a71a68724a34c4d0fe911", "v": "计时段"}
 {"k": "Sector 1|d99e2b4ce007ab8500978e93f3c8257c", "v": "计时段1"}
 {"k": "Sector 2|eebfb92013ddb3842d8d1ce8145fda7f", "v": "计时段2"}
 {"k": "Sector 3|9d25dcb824e72bcede1ab3e3b38c9d2d", "v": "计时段3"}
@@ -10098,7 +10098,7 @@
 {"k": "We can also check to see that the gearbox has been fixed by opening the condition tab…|8cb0d0e0c7ed7bc29e661de06ee58344", "v": "我们还可以通过打开条件选项卡来检查变速箱是否已修复."}
 {"k": "Close Condtion Panel|00c43de98b38f4cac17465161df04e75", "v": "关闭条件面板"}
 {"k": "Spot on! That's much better! \n\nYou can close the condition panel by clicking the Condition button again, or clicking away from the panel.|51ec11cae48c6164bf87180516b18991", "v": "太棒了！好多了！\n\n您可以通过再次单击“条件”按钮或单击离开面板来关闭条件面板。"}
-{"k": "Before our other driver starts feeling neglected, let's check up on them...\n\nLooking at the <b>sector times</b> shows us how their lap is going. Each circuit is broken up into three sectors, represented by the three dots. |3a1881984443a44054296a3f559483f2", "v": "在我们的其他车手开始感到被忽视之前，让我们检查一下他们.\n\n查看<b>计时段时间</b>可以了解他们的圈速。每条赛道分为三个计时段，由三个点表示。"}
+{"k": "Before our other driver starts feeling neglected, let's check up on them...\n\nLooking at the <b>sector times</b> shows us how their lap is going. Each circuit is broken up into three sectors, represented by the three dots. |3a1881984443a44054296a3f559483f2", "v": "在我们的其他车手开始感到被忽视之前，让我们检查一下他们。\n\n查看<b>计时段成绩</b>可以了解他们的圈速。每条赛道分为三个计时段，由三个点表示。"}
 {"k": "PACE|a07127d952ba6758ae1e08d5d703d8ef", "v": "配速"}
 {"k": "A white circle means they haven't beaten their best time. A green circle means they've achieved a new personal best, while purple means they've driven the sector faster than any other driver on the track!|205687aa6358f27d35303cc40de1426e", "v": "一个白色圆圈表示他们还没有打破自己的最好成绩。一个绿色圆圈表示他们已经取得了一个新的个人最好成绩，而紫色则表示他们在赛道上比任何其他车手都快！"}
 {"k": "Standings Panel|b4e06319006079a7ce55e7b33fac6bdc", "v": "站数面板"}
@@ -10414,7 +10414,7 @@
 {"k": "Here you can see who the driver's mechanic is. You can also see their relationship with the driver.|b556df6fd59e6d268cf066148b5529aa", "v": "在这里你可以看到谁是司机的机械师。你也可以看到他们与司机的关系。"}
 {"k": "This shows your drivers track confidence|a7f541baecaa795c198f13748a358e06", "v": "这表明您的车手对赛道充满信心"}
 {"k": "Marketability shows how likely this driver is to attract more and better sponsors.|5a1945c195935d1622e23df1b399e434", "v": "市场性显示了这个驱动程序吸引更多更好的赞助商的可能性。"}
-{"k": "Form and History|04d84fbd2444aa3f6184b7fd89bab6be", "v": "形式与历史"}
+{"k": "Form and History|04d84fbd2444aa3f6184b7fd89bab6be", "v": "状态与历史"}
 {"k": "Here you can see the drivers' current form as well as a list of their historical season results.|e9a34c955ca991936d09ec0e65d6be65", "v": "在这里您可以看到车手的当前状态以及他们的历史赛季成绩列表。"}
 {"k": "Here we can see information about the drivers current contract. As well as options to compare them to the other drivers, sign them and fire them if they are one of our drivers.|b1bf2039bb5c354ff19165212ec3deae", "v": "在这里，我们可以看到有关司机当前合同的信息。以及将他们与其他司机进行比较的选项，如果他们是我们的司机之一，请签署他们并解雇他们。"}
 {"k": "Comparing Drivers|607dc9323a629d6b8b7bda087cd25cee", "v": "比较驱动程序"}
@@ -10565,7 +10565,7 @@
 {"k": "Knowledge|1e984dbe12c8a779526c498701b8bc73", "v": "知识"}
 {"k": "From here you can apply bonuses to each car. These bonuses can be gained through the pre-race practice session or from having good relationships between your drivers and mechanics.\r\n\r\nTip: The relationship between your drivers and mechanics improves with each race.|5943e466bb287b54e58a5129204fece2", "v": "从这里，您可以为每辆车应用奖金。这些奖金可以通过赛前练习或通过车手与机械师之间的良好关系获得。\n\n提示：车手与机械师之间的关系随着每场比赛而改善。"}
 {"k": "From here you can choose how aggressive your drivers are at the start of the session.|dff5a48874faf0870ee5d826cdcbe26a", "v": "从这里您可以选择您的驱动程序在会话开始时的积极性。"}
-{"k": "Sponsor Objective|4efd940e43897ea79c5c7c4d2f4dc1c2", "v": "申办方目标"}
+{"k": "Sponsor Objective|4efd940e43897ea79c5c7c4d2f4dc1c2", "v": "赞助商目标"}
 {"k": "This shows the target your sponsor wants you to hit. Hitting the target earns you a portion of the prize-money pool that the sponsor is offering.|0f8214051ce87b327330092cdecae55c", "v": "这显示了你的赞助商希望你击中的目标。击中目标可以为你赢得赞助商提供的奖金池的一部分。"}
 {"k": "The driver's feedback score reflects how much information they can give you about a track. If their feedback score is high, you can earn more bonuses in the practice session for the race.|f21cf72bab72315210f911546b5138bf", "v": "车手的反馈分数反映了他们可以为您提供的赛道信息量。如果他们的反馈分数高，您可以在比赛的练习环节中获得更多奖金。"}
 {"k": "Driver Morale|8614d6f32897ff657b81bed18d3ea59a", "v": "车手士气"}
@@ -10616,7 +10616,7 @@
 {"k": "This shows the condition of the suspension. The condition of the suspension will affect the car's <b>mid-speed corners</b>.|9f90df97e4294a09d309dec94f25096e", "v": "这显示了悬挂的状况。悬挂的状况将影响赛车的<b>中速转弯</b>。"}
 {"k": "Stint type|aaa3fcfe6a90ececdabbc660808ed28d", "v": "跑圈类型"}
 {"k": "Here you can see you current practice knowledge as well as set what you would like the driver to practice on this run.|c3157f44e2d696e27b9170a482d45942", "v": "在这里您可以看到您当前的练习知识以及设置您希望驾驶员在此运行中练习的内容。"}
-{"k": "Form shows how well a driver has been performing in recent events. This can have an effect on upcoming events as well.|ec94af14fa1cc3a486ddb0a1be397031", "v": "表单显示了一个驱动程序在最近的事件中的表现。这也会对即将到来的事件产生影响。"}
+{"k": "Form shows how well a driver has been performing in recent events. This can have an effect on upcoming events as well.|ec94af14fa1cc3a486ddb0a1be397031", "v": "状态显示车手在近期比赛中的表现，也会影响接下来的比赛。"}
 {"k": "Mechanic bonuses are unlocked when mechanics and drivers build up a strong realtionship. Each mechanic has two bonuses that can be unlocked.|73c7f302590c9c93401aedd8b4d94213", "v": "当机械师和驾驶员建立了牢固的关系时，机械师的奖励就会被解锁。每个机械师都有两个可以解锁的奖励。"}
 {"k": "This bar indicates how good the team's pit crew is relative to the rest of the series.|3b4a6bda6cef0bcda4de6a2a50e734a0", "v": "该条表示车队的进站团队相对于系列赛其余部分的表现有多好。"}
 {"k": "Class-Based Racing|2d6f996c4bac0ea88d591205901888f1", "v": "基于类的赛车"}
