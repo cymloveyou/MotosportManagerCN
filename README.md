@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Game](https://img.shields.io/badge/Steam-AppID%20415200-1b2838.svg)](https://store.steampowered.com/app/415200/)
-[![Patch](https://img.shields.io/badge/patch-v1.0-green.svg)](../../releases)
+[![Patch](https://img.shields.io/badge/patch-v1.01-green.svg)](../../releases)
 
 把《Motorsport Manager》的界面、邮件、新闻、采访、教程、推特、赛事解说等**全部文本**替换为简体中文，
 并重建了游戏内的 TextMesh Pro 位图字体，让中文能正常显示。
@@ -20,7 +20,7 @@
 
 ## 一、安装
 
-**从 [Releases](../../releases) 下载 `MM-Chinese-Patch-v1.0.zip`。**
+**从 [Releases](../../releases) 下载 `MM-Chinese-Patch-v1.01.zip`。**
 
 1. 关闭游戏。
 2. 把压缩包解压到游戏的安装目录里（和 `MM.exe` 同级）：
@@ -215,7 +215,7 @@ python scripts/package_release.py
 
 ```
 dist/resources.assets            373 MiB（原文件 214 MiB）
-dist/MM-Chinese-Patch-v1.0.zip   release 包
+dist/MM-Chinese-Patch-v1.01.zip   release 包
 dist/补丁信息.json               版本、MD5、覆盖率等发布信息
 ```
 
