@@ -409,7 +409,7 @@
 {"k": "The driver can be liked or disliked by other members of staff. A harmonious team is easier to manage.|fb9c78e44f8ae868448cbcdb003974e9", "v": "司机可能会受到其他员工的喜欢或不喜欢，一个和谐的团队更容易管理。"}
 {"k": "A popular driver can be a real asset - or they can cause problems. \n\nChairman: The big boss can have his own favourites, and may put pressure on you to treat them slightly differently. \n\nFans: If you were to sack a fan-favourite driver, you'll cause a ruckus!\n\nSponsors: A sponsor-friendly driver may attract new deals and offers to the team, and increase the team's marketability.|c615fc561770ee0a1399e92e6f56f86d", "v": "受欢迎的车手可能是真实的资产--也可能会带来问题。\n\n主席：大老板可能有自己的最爱，可能会给你施加压力，让你稍微区别对待他们。\n\n粉丝：如果你要解雇粉丝喜爱的车手，你会引起骚动！\n\n赞助商：粉丝友好的车手可能会为车队吸引新的交易和报价，并提高车队的市场竞争力。"}
 {"k": "Personality traits add modifiers to stats, performances and relationships. There are two types of trait: those related to the personality of the driver, and those related to their character on the race track.\n\nPersonality traits can be gained or lost over the course of the game. The addition of a Psychologist to the HQ allows the chance to try to change, add or remove traits.|f9a0451c5bc5069c86fdadc8e38cc181", "v": "性格特征会对统计数据、表现和关系进行修改。有两种类型的特征：与车手性格相关的特征和与其在赛道上的角色相关的特征。\n\n在游戏过程中可以获得或失去性格特征。将心理学家添加到总部可以尝试更改、添加或删除特征。"}
-{"k": "Team Player|cea2f400864dc5282d8a0af84aa8a100", "v": "队球员"}
+{"k": "Team Player|cea2f400864dc5282d8a0af84aa8a100", "v": "团队合作者"}
 {"k": "\"The team comes first.\"|5d0d553b2f180fa2b66f0db20e987649", "v": "“团队第一。”"}
 {"k": "Selfish|05983da67deca23ba7ecbad6b129be16", "v": "自私"}
 {"k": "\"I think I'll take that new part...\"|ae5784e5396b6e8b36a6d4b6ab6a5760", "v": "“我想我会接受那个新角色...”"}
@@ -1068,9 +1068,9 @@
 {"k": "\"Uh, {Player:FirstName} is going a bit crazy in the interviews...\"|cca0d13d6b6dfabe7338b702b5477f69", "v": "“呃，{Player:FirstName}在面试中表现得有点疯狂...”"}
 {"k": "\"I thought {Player:FirstName} liked me!\"\n|44b8c9d7c60de41fdb6f83a4a008d9f1", "v": "“我以为{Player:FirstName}喜欢我！\"\n"}
 {"k": "\"It means a lot for {Player:FirstName} to say that about me...\"|f3b80eb8e0632c51b55ca0683c23c3c5", "v": "“{Player:FirstName}这么说我对我来说意义重大...”"}
-{"k": "Compare Driver|b3449c8a286afa26247a50dc7927aa29", "v": "比较动因"}
-{"k": "Compare Mechanic|ccb20353e4aee3f9f75991e8ee0b17ba", "v": "比较机械师"}
-{"k": "Compare Designer|deeb02852290ec01d6606be2167a4833", "v": "比较设计器"}
+{"k": "Compare Driver|b3449c8a286afa26247a50dc7927aa29", "v": "对比车手"}
+{"k": "Compare Mechanic|ccb20353e4aee3f9f75991e8ee0b17ba", "v": "对比技师"}
+{"k": "Compare Designer|deeb02852290ec01d6606be2167a4833", "v": "对比设计师"}
 {"k": "Talk with Driver|7144143e199b04e86fdb199f3c9ab6ef", "v": "与驾驶员交谈"}
 {"k": "Visit Psychologist|02defc7841680abd7bfd8bb4e36edb42", "v": "访视心理医生"}
 {"k": "Emotional|1745a9fe281909d4335ea83cf8e87393", "v": "情感"}
@@ -1096,7 +1096,7 @@
 {"k": "High|655d20c1ca69519ca647684edbb2db35", "v": "高"}
 {"k": "Very High|9055b27d1f6ac3646c5a839d31134140", "v": "非常高"}
 {"k": "Opinion of Team|cc3aeb398eb28aa4911050527c62a0fd", "v": "团队意见"}
-{"k": "Happiness With Team|32f0199838d421843f8aee434f480f80", "v": "团队快乐"}
+{"k": "Happiness With Team|32f0199838d421843f8aee434f480f80", "v": "团队满意度"}
 {"k": "Make Board Request|ff012f47013a75659ae96b87185dad31", "v": "提出董事会请求"}
 {"k": "Key Staff|f67a2a88c01157a14a460c8bdce8f72d", "v": "主要工作人员"}
 {"k": "This breakdown shows the Team Principal (you!) and your other key staff.\n\nPoachability indicates how likely your staff are to be snapped up by other teams. If their poachability is high, you might want to think about offering them a new contract.|ce67d191f07c9c5ff7fa2d13496f9fea", "v": "此细分显示了车队领队（您！）和您的其他关键员工。\n\n可挖性表示您的员工被其他团队挖走的可能性。如果他们的可挖性很高，您可能需要考虑为他们提供新合同。"}
@@ -1183,7 +1183,7 @@
 {"k": "Credit Rating|0c50a24aaae5c33bbb151524b2b7739a", "v": "信用评级"}
 {"k": "Bank Debt|95f09967edfacfa94bd1178b5a3c354f", "v": "银行债务"}
 {"k": "Request Loan|740bff9e3865bfa3c53f25b60a2ccc71", "v": "申请贷款"}
-{"k": "Total|96b0141273eabab320119c467cdcaf17", "v": "总"}
+{"k": "Total|96b0141273eabab320119c467cdcaf17", "v": "总计"}
 {"k": "Monthly Payment|c102e118fbbbd49822b7730b02f3f0d0", "v": "月供"}
 {"k": "Paid Off|564a69ad88b2879058094b28b9297c26", "v": "还清"}
 {"k": "Remaining|5a1119ecb764165f27cb37b6f50134f2", "v": "剩余"}
@@ -1197,7 +1197,7 @@
 {"k": "This panel will periodically be filled up with offers from companies who are seeking to sponsor you. To see the detail of one of these offers, simply click on it.\n\nThese deals may seem good, but remember that the best deals are often found by searching for sponsors yourself!|03edc171e96e18cab672ef7e87424f03", "v": "此面板将定期充满寻求赞助您的公司提供的优惠。要查看其中一个优惠的详细信息，只需单击它。\n\n这些优惠可能看起来不错，但请记住，最好的优惠通常是通过自己搜索赞助商找到的！"}
 {"k": "Searching for a sponsor is the best way to find a good deal. \n\nSponsors have different marketing budgets. These fluctuate, depending on how well the company is doing.\n\nThe prestige of a sponsor will dictate how difficult they are to please when it comes to hospitality arrangements. It also defines how happy they are to do business with you! \n\nSponsors may also prefer not to sponsor a team which is currently sponsored by a rival company (ie. a company within that category).|c479f79dd3b9e13ae6cae02d1eb9d47d", "v": "搜索赞助商是找到优惠的最佳方法。\n\n赞助商有不同的营销预算。这些预算会根据公司的经营情况而波动。\n\n赞助商的声望将决定他们在招待安排方面有多难取悦。它还决定了他们与您做生意的快乐程度！\n\n赞助商也可能不愿意赞助目前由竞争对手公司（即该类别中的公司）赞助的团队。"}
 {"k": "Keeping your sponsors happy is very important for two reasons: happier sponsors pay out more cash, and if a sponsor becomes very unhappy they will up and leave.\n\nSponsor happiness depends on four categories:\n\nPerformance - how well you are doing within the championship.\n\nMedia - how much attention your comments are gaining.\n\nHospitality - how much cash you splash on the sponsors. \n\nLast Race Attended - when you last invited them along to the race. |f54fcf0cfb85fa2d335dd2663dfc0887", "v": "保持赞助商的满意度非常重要，原因有两个：满意的赞助商支付更多的现金，如果赞助商变得非常不高兴，他们会离开。\n\n赞助商的满意度取决于四个类别：\n\n表现-您在锦标赛中的表现如何。\n\n媒体-您的评论获得了多少关注。\n\n好客-您向赞助商投入了多少现金。\n\n上次参加比赛-您上次邀请他们沿着参加比赛的时间。"}
-{"k": "Clauses are items which you have agreed with the sponsor during contract negotiations.\n\nIf you fail to complete a clause, you will suffer a large penalty to that sponsor's happiness levels.|048a0b73e1d96ac835eba424a46e715f", "v": "条款是您在合同谈判期间与赞助商达成一致的项目。\n\n如果您未能完成某个条款，您将受到该赞助商幸福水平的较大处罚。"}
+{"k": "Clauses are items which you have agreed with the sponsor during contract negotiations.\n\nIf you fail to complete a clause, you will suffer a large penalty to that sponsor's happiness levels.|048a0b73e1d96ac835eba424a46e715f", "v": "条款是您在合同谈判期间与赞助商达成一致的项目。\n\n如果您未能完成某个条款，您将受到该赞助商满意度水平的较大处罚。"}
 {"k": "Hi {SponsorLiaisonFirstName}. Would you be interested in sponsoring {Player:Team}? We're a quality outfit!|df7eaa83b78c02528bf725b77dd42fba", "v": "您好{SponsorLiaisonFirstName}。您是否有兴趣赞助{Player:Team}？我们是高品质的团队！"}
 {"k": "I don't suppose you fancy sponsoring {Player:Team}, do you? We know how to put on a quality spread.|ce1b91c40b8d013dafe5e226afbcd139", "v": "我想您不想赞助{Player:Team}，是吗？我们知道如何制作高质量的跨页。"}
 {"k": "I've always been a big fan of {SponsorName}! Seriously. Big fan. Do you, er, fancy sponsoring us?|e4e70926ecb04898c7302a79e18a7cb4", "v": "我一直是{SponsorName}的超级粉丝！说真的。超级粉丝。你，呃，想赞助我们吗？"}
@@ -1218,11 +1218,11 @@
 {"k": "{ThisYear} Car|50877d67158c1177a3079334e0baa267", "v": "{ThisYear}车"}
 {"k": "{ThisYear} Sponsor Revenue|5ae455d2d274379829b2568ada87aa78", "v": "{ThisYear}赞助商收入"}
 {"k": "{NextYear} Sponsor Revenue|73ea56a37ae45cb33b696bb1048572ba", "v": "{NextYear}赞助商收入"}
-{"k": "Slot|9234cc57c43f272b55a94b0069fe62d1", "v": "槽"}
+{"k": "Slot|9234cc57c43f272b55a94b0069fe62d1", "v": "赞助位"}
 {"k": "No Sponsor|b241c91bd6bfa486e7193c71bbc3d014", "v": "没有赞助商"}
 {"k": "Our Sponsors|be27182444192b60205eb496667d90bd", "v": "我们的赞助商"}
 {"k": "Deal expires at the end of the {SponsorExpiryYear} season|07c4539700554dab69253e8fcc323ba3", "v": "交易在{SponsorExpiryYear}赛季结束时到期"}
-{"k": "Happiness|edccf286ccd738e8c4fc1ed56e10aced", "v": "幸福"}
+{"k": "Happiness|edccf286ccd738e8c4fc1ed56e10aced", "v": "满意度"}
 {"k": "Average|b1897515d548a960afe49ecf66a29021", "v": "平均"}
 {"k": "Unhappy|65572a364dd80bd5de15a398b8f5150d", "v": "不开心"}
 {"k": "Potential Value of Deal|f40a0c530da14fce7e71c20f2cab48cb", "v": "交易的潜在价值"}
@@ -1547,7 +1547,7 @@
 {"k": "Engineering Team|62c73124de72433ac48d1059e9cd4388", "v": "工程团队"}
 {"k": "{CurrentDesignStaffWorkingHours} Hours|c88b71e66caaf97f1aaf49ce389bdb3c", "v": "{CurrentDesignStaffWorkingHours}小时"}
 {"k": "Average: {AverageDesignStaffWorkingHours} Hours|81e0981ebff60cbf8d176887dfa4b492", "v": "平均值：{AverageDesignStaffWorkingHours}小时"}
-{"k": "Player|636da1d35e805b00eae0fcd8333f9234", "v": "球员"}
+{"k": "Player|636da1d35e805b00eae0fcd8333f9234", "v": "经理"}
 {"k": "Team Manager|8a11308e5f289d972f7e249fca393962", "v": "团队经理"}
 {"k": "Backstory|4ae5a856edbed0f348118a45750e532c", "v": "背景故事"}
 {"k": "Talk to Press|25d1b2e1e3399561ee7067b8728f4b2d", "v": "与媒体交谈"}
@@ -1669,7 +1669,7 @@
 {"k": "Race {RaceNumber}|4804b645405cd8af6cc56554e914fc39", "v": "比赛{RaceNumber}"}
 {"k": "Qualified|71c9a8e40cea3d43a08f0436437ee819", "v": "晋级"}
 {"k": "Finished|8f3d10eb21bd36347c258679eba9e92b", "v": "完成"}
-{"k": "Points|75dd5f1160a3f02b6fae89c54361a1b3", "v": "点"}
+{"k": "Points|75dd5f1160a3f02b6fae89c54361a1b3", "v": "积分"}
 {"k": "Fastest Lap|dd27b5600b12440f08b81307ae342622", "v": "最快圈速"}
 {"k": "Rating|dda9c06f33071c9b6fc237ee164109d8", "v": "评级"}
 {"k": "Driver Details|e7de99c322274bb1f74481835e1d4e8b", "v": "驱动程序详细信息"}
@@ -1861,8 +1861,8 @@
 {"k": "Sponsor Offer|c8653dd553ad0ce8ad492ebb3aab583c", "v": "赞助商优惠"}
 {"k": "Free Sponsor Slots|58d19c37572ad8b39c53c5c29e98fcc7", "v": "免费赞助商名额"}
 {"k": "Media Message|02d18d2594dc76f0489237f9c5a02e4e", "v": "媒体消息"}
-{"k": "Dilemmas|5a07a8b6eb2ca03b478f13f5037afb4e", "v": "两难问题"}
-{"k": "Dilemma Resolved|f4ae3d110edf591510ae5c25957e2f40", "v": "两难问题已解决"}
+{"k": "Dilemmas|5a07a8b6eb2ca03b478f13f5037afb4e", "v": "两难事件"}
+{"k": "Dilemma Resolved|f4ae3d110edf591510ae5c25957e2f40", "v": "两难事件已解决"}
 {"k": "The dilemma has been resolved.|3db20b58ecc8b4ac7c595c0b467d16ee", "v": "这个难题已经解决了。"}
 {"k": "Driver Fired|cd062dac0637c00152dc082f1fb7f6dd", "v": "驱动程序已启动"}
 {"k": "Mechanic Fired|21c0721b2c93164066806ef0e0fd7436", "v": "机械师被解雇"}
@@ -1887,7 +1887,7 @@
 {"k": "Job Application Sent|c9a31fef4204b2c311eebd3e4cdf7db2", "v": "职位申请已发送"}
 {"k": "{TeamAppliedTo:Name} have received your application.|1dca83288aa188abbf2f6c7647fba9cb", "v": "{TeamAppliedTo:Name}我收到了你的申请。"}
 {"k": "New Vote|d1caa357dd06defb5c294491690b479c", "v": "新的投票"}
-{"k": "A new voting session has started at the GMA.|4a94a024dc2cc03f9814512d2e37c926", "v": "新的投票会议已在全球海洋环境状况评估会议上开始。"}
+{"k": "A new voting session has started at the GMA.|4a94a024dc2cc03f9814512d2e37c926", "v": "新的投票会议已在GMA开始。"}
 {"k": "Construction Started|8d07881278941be982aa631097a7f738", "v": "三峡建设动工"}
 {"k": "Building works on your {Building:Name} are underway.|c69a5a84cc4b362c50b687b21195476c", "v": "您的{Building:Name}正在进行构建工作。"}
 {"k": "Upgrade Started|4978d7717646fb68b3126e89c9eb69cf", "v": "已开始升级"}
@@ -2087,17 +2087,17 @@
 {"k": "July Car Development Start Date|114a201fc8020e8c1c9191e4d09d9bdf", "v": "7月汽车开发开始日期"}
 {"k": "August Car Development Start Date|2812d707a3eaa5ad19ed696c4a61dc97", "v": "8月汽车开发开始日期"}
 {"k": "September Car Development Start Date|96c8d4ac600a2ef0a322a7c48e480049", "v": "9月汽车开发开始日期"}
-{"k": "Spec Engines|71a5e75225adbfcb195a002e4c323714", "v": "规格引擎"}
+{"k": "Spec Engines|71a5e75225adbfcb195a002e4c323714", "v": "统一规格引擎"}
 {"k": "Engines can be developed|61bb9168daaa2139c1ec32620d2b2339", "v": "发动机可以开发"}
-{"k": "Spec Gearboxes|3fb1b9b15bf1412071ac27544adc9f9b", "v": "齿轮箱规格"}
+{"k": "Spec Gearboxes|3fb1b9b15bf1412071ac27544adc9f9b", "v": "统一规格变速箱"}
 {"k": "Gearboxes can be developed|6c43a8e46c8bb1b5a60574e1d122df4f", "v": "齿轮箱可以开发"}
-{"k": "Spec Aerodynamics|d82511a0104a3f5fd00b753a523ffa7d", "v": "规范空气动力学"}
+{"k": "Spec Aerodynamics|d82511a0104a3f5fd00b753a523ffa7d", "v": "统一规格空气动力学"}
 {"k": "Aerodynamics can be developed|741fe2542085e161b6a53ec699374e59", "v": "空气动力学可以发展"}
-{"k": "Spec Front Wings|589e62c1f2b78b4d4cabc26f0f772e01", "v": "规格前翼"}
+{"k": "Spec Front Wings|589e62c1f2b78b4d4cabc26f0f772e01", "v": "统一规格前翼"}
 {"k": "Front Wings can be developed|95fbc8c1cb5dba6c9899d176d9bc028e", "v": "前翼可以发展"}
-{"k": "Spec Rear Wings|cda432b14ad514964fabe5948a924ab8", "v": "规格尾翼"}
+{"k": "Spec Rear Wings|cda432b14ad514964fabe5948a924ab8", "v": "统一规格尾翼"}
 {"k": "Rear Wings can be developed|175e6c65cca864c503ac9105df007e7a", "v": "后翼可以开发"}
-{"k": "Spec Suspension Systems|5bf147d9a5131ae3d79d7d2a74308ed2", "v": "Spec悬挂系统"}
+{"k": "Spec Suspension Systems|5bf147d9a5131ae3d79d7d2a74308ed2", "v": "统一规格悬挂系统"}
 {"k": "Suspension systems can be developed|f86f59d343ed774e6bf5ab00f95ff33a", "v": "可以开发悬挂系统"}
 {"k": "Spec Brakes|54d6c1b1bee0fc2882b99e7c0263c40c", "v": "统一规格刹车"}
 {"k": "Brakes can be developed|b27863ccce1d59f15107e2078243ea83", "v": "刹车可以开发"}
@@ -2260,7 +2260,7 @@
 {"k": "Some HQ buildings increase your drivers' improvement rates, allowing them to work on their Overtaking or Braking, for example.|4a1fc66b09cf75077914510acafb7681", "v": "一些总部建筑物可以提高驾驶员的改进率，例如，允许他们在超车或刹车上下功夫。"}
 {"k": "Some GMA votes can swap the current layout of a track. The new layout may focus on different areas, such as cornering or top speed.|b59e780279128623f8109e9624703e7b", "v": "一些GMA投票可以交换当前赛道的布局。新的布局可能侧重于不同的领域，如转弯或最高速度。"}
 {"k": "Don't forget to keep designing new car parts! A car's stats drastically impacts how it will perform on race weekends.|534643b1beb4b17bb29cc1c4351bed8a", "v": "别忘了不断地设计新的汽车部件！汽车的性能会极大地影响它在周末比赛中的表现。"}
-{"k": "Some racing tiers lock development of different car parts. You cannot upgrade or improve these 'Spec' parts.|c1a920f304248e3d1d8959af12949af6", "v": "一些赛车等级会锁定不同的赛车部件。你不能升级或改进这些“特殊”部件。"}
+{"k": "Some racing tiers lock development of different car parts. You cannot upgrade or improve these 'Spec' parts.|c1a920f304248e3d1d8959af12949af6", "v": "某些赛车等级会锁定不同赛车部件的开发。你无法升级或改进这些“统一规格”部件。"}
 {"k": "When signing sponsors, ensure you pick race bonuses that seem achieveable!|d82f826417b1b0cf6753ac94d89c728f", "v": "当签署赞助商，确保你选择的比赛奖金，似乎是合理的！"}
 {"k": "Building a Forecasting Centre will provide you with more information about weather conditions on race weekends.|f76fa15970cdd21cfc60220d3aeee396", "v": "建立一个预报中心将为您提供更多关于比赛周末天气状况的信息。"}
 {"k": "Some tracks (such as Ardennes) only have one track layout. However, other tracks (such as Phoenix) have up to five different layouts that can be voted in by the GMA.|ee04477feebfc98c8d5d8b916cbd51fa", "v": "有些曲目（如阿登）只有一个曲目布局。然而，其他曲目（如凤凰）有多达五个不同的布局，可以由GMA投票。"}
@@ -2327,7 +2327,7 @@
 {"k": "Drivers will temporarily gain a small boost to morale whenever they sign a new contract.|d2110c4d7866d57db7af09e826a18b87", "v": "每当司机签下新合同时，他们的士气都会暂时得到一点提升。"}
 {"k": "Your car's fuel depletes more quickly in higher engine modes.|296919133607401051f778f38eee33ba", "v": "你的车的燃料消耗更快，在更高的引擎模式。"}
 {"k": "Your tyre wear degrades faster when a driver is using a more aggressive driving style.|b8c14eb1ca18faf959839a05127cca00", "v": "当驾驶员使用更激进的驾驶风格时，轮胎磨损会更快。"}
-{"k": "When voting in the GMA, teams will often lead towards sides which align with their own political agendas. Some teams are more traditional, for example.|a755007918ffba0684831bb6f807baa8", "v": "在全球海洋环境状况评估中投票时，团队通常会倾向于与自己的政治议程一致的一方。例如，有些团队更传统。"}
+{"k": "When voting in the GMA, teams will often lead towards sides which align with their own political agendas. Some teams are more traditional, for example.|a755007918ffba0684831bb6f807baa8", "v": "在GMA投票时，车队往往会倾向于与自己政治议程一致的一方。例如，有些车队更传统。"}
 {"k": "Your 'Loyalty' stat decreases whenever you change jobs or fire staff and drivers. Drivers and staff take this into acount when thinking aboout renewing their contract.|37f32cc341a3a4edcb593dbf2dc4fee9", "v": "当你换工作或解雇员工和司机时，你的忠诚度会下降。司机和员工在考虑续约时会考虑到这一点。"}
 {"k": "Your 'Race Management' stat increases with successful races and decreases with poor race results. A race is considered successful when you've hit your Chairman's targets.|afc3258ff0fd363b49e3a926591bd9ce", "v": "你的“比赛管理”属性随着比赛的成功而增加，随着比赛成绩的不佳而减少。当你达到主席的目标时，比赛就被认为是成功的。"}
 {"k": "Your 'Financial' stat increases when you're in the black and decreases when you're in the red.|24596ae66a3ae309015a8bcf46b23b53", "v": "当你处于黑色时，你的“财务”属性会增加，当你处于红色时，它会减少。"}
@@ -2352,7 +2352,7 @@
 {"k": "Control all of your cashflow.|601ec6d7174513ee4a01f58ddc45ef3e", "v": "控制您的所有现金流。"}
 {"k": "Change your preferences.|c36c8a6f5a20b611c8898ad27a096ebd", "v": "更改您的首选项。"}
 {"k": "Check out the current Championship standings.|664723df0c3ac905532c87ce827cf00e", "v": "看看目前的冠军排名。"}
-{"k": "The breakdown of your team.|910961c24e017793f1ff4d7bb2d1ea02", "v": "你团队的崩溃。"}
+{"k": "The breakdown of your team.|910961c24e017793f1ff4d7bb2d1ea02", "v": "你的车队概况。"}
 {"k": "Your currently contracted drivers.|09961e0d8499f87c66fcdf48c81c24a8", "v": "你现在的司机。"}
 {"k": "New Car Design|6a5e1dc8488b39921ff38fca0bc6681b", "v": "新车设计"}
 {"k": "Make all the calls on your car for the new season.|c16c1a9005b99d5644e8d1582fc489ab", "v": "为新赛季打电话给你的车。"}
@@ -2418,7 +2418,7 @@
 {"k": "View Car|6d564eafab6e365c23bbe0f12c169bc6", "v": "查看汽车"}
 {"k": "Age:|25235196c2744e9050067d45587d6a8b", "v": "年龄："}
 {"k": "Patience:|38f1929cc6c7630c8f3a26aeaa3eff90", "v": "耐心："}
-{"k": "Happiness:|813d7b5f73b4766cc3aa53438834eb7f", "v": "幸福："}
+{"k": "Happiness:|813d7b5f73b4766cc3aa53438834eb7f", "v": "满意度："}
 {"k": "Apply For Job|66cf54239c2feb1522c84c31116f9c90", "v": "申请职务"}
 {"k": "Waiting For Decision|68bf8def38f26f8f59afacc31e6d74cf", "v": "等待决定"}
 {"k": "Team Principal|643e8d0fe5b7f4dbce6742bcc019dcf1", "v": "车队负责人"}
@@ -2568,7 +2568,7 @@
 {"k": "Season Form|94111a68e61a8f66b20ec88058a023d1", "v": "赛季状态"}
 {"k": "Contract Details|b40f3d8bf733336e0f66eea2a56f7a8a", "v": "合同细节"}
 {"k": "Yearly Cost|2a60cb7ab72d60383604b78c7cda27e5", "v": "年度费用"}
-{"k": "Fire|bd2b7e5f85a6ea65065c4ebc6d7c95bb", "v": "火"}
+{"k": "Fire|bd2b7e5f85a6ea65065c4ebc6d7c95bb", "v": "解雇"}
 {"k": "Renew|0b9feba3fbb861d2f822c42a07fc9a04", "v": "更新"}
 {"k": "Looking for new drivers?|1b1f185b83a0f503e7fd2a784117a55c", "v": "寻找新的司机？"}
 {"k": "Strategy|83de191c12c3c109006c4593128d8bb6", "v": "战略"}
@@ -2586,7 +2586,7 @@
 {"k": "Tertiary Colour|7852b211ac349ca5aa316b10285376f1", "v": "第三色"}
 {"k": "Trim Colour|445e7a6519f1ff2951a054445ea47016", "v": "装饰颜色"}
 {"k": "Auto Generate|24468d7ce98584acdd6b8369e76c9a48", "v": "自动生成"}
-{"k": "Driver Happiness|7093aa2f42a6290a0c72fdaf1c3fd2dd", "v": "司机幸福"}
+{"k": "Driver Happiness|7093aa2f42a6290a0c72fdaf1c3fd2dd", "v": "车手满意度"}
 {"k": "No Rules Broken!|f10046a2776e061fa72959fa9a9b3abe", "v": "没有规则被打破！"}
 {"k": "Illegal Parts Not Detected!|056c68f98119686af0f01b3dc67c351d", "v": "未检测到非法部件！"}
 {"k": "Remaining Funds|0b300661fbb6196e0d5a395c59ca49e4", "v": "剩余资金"}
@@ -2614,12 +2614,12 @@
 {"k": "Qualifying Bonus|e27742432dbc64407593a4e342182e98", "v": "排位赛奖金"}
 {"k": "Race Bonus|cc77bf88fe975372148e2eeef8c91c7d", "v": "赛事奖金"}
 {"k": "Buyout Clause|3921c03ee4908b35c787506e38d1e67d", "v": "买断条款"}
-{"k": "Slot 1|4e420f0895c7c6aeabc962b55c31bcd4", "v": "时隙1"}
-{"k": "Slot 2|cb90ff75f6769672089edcf1b5a430c2", "v": "插槽2"}
-{"k": "Slot 3|3735aee7f055e57d6433e5410f3da6e2", "v": "时隙3"}
-{"k": "Slot 4|887b39c10aad67e9f9204c161d79db1c", "v": "槽4"}
-{"k": "Slot 5|7197e97e5cc45d20e05348cfc8f820c7", "v": "槽5"}
-{"k": "Slot 6|8af7c48e198d40f35b57eac5e34807ad", "v": "槽6"}
+{"k": "Slot 1|4e420f0895c7c6aeabc962b55c31bcd4", "v": "赞助位1"}
+{"k": "Slot 2|cb90ff75f6769672089edcf1b5a430c2", "v": "赞助位2"}
+{"k": "Slot 3|3735aee7f055e57d6433e5410f3da6e2", "v": "赞助位3"}
+{"k": "Slot 4|887b39c10aad67e9f9204c161d79db1c", "v": "赞助位4"}
+{"k": "Slot 5|7197e97e5cc45d20e05348cfc8f820c7", "v": "赞助位5"}
+{"k": "Slot 6|8af7c48e198d40f35b57eac5e34807ad", "v": "赞助位6"}
 {"k": "Continent|0bb9e10a3c4b03e6119e6c10b20d6869", "v": "大陆"}
 {"k": "Fast|e16b5b7f26f54214445cbe38d72c2828", "v": "快速"}
 {"k": "Race Trim|3606071e4cac396455a15e132fef69eb", "v": "座圈装饰"}
@@ -2641,7 +2641,7 @@
 {"k": "Marketability:|7687b9359a64ba38341fb2fbb07c2030", "v": "市场性："}
 {"k": "Breakdown|15f2edbc1c359d13a40f962a24c058f8", "v": "耗时明细"}
 {"k": "Team Marketability:|69c8a2acb1c9506554cee71bf4d98b65", "v": "团队营销能力："}
-{"k": "Sponsor Appeal level:|02f80c1f441762428c614290add5d0a8", "v": "申办者上诉级别："}
+{"k": "Sponsor Appeal level:|02f80c1f441762428c614290add5d0a8", "v": "赞助商吸引力等级："}
 {"k": "Sponsorship Offers|e293145381b07cc068535e586b00787f", "v": "赞助优惠"}
 {"k": "Sponsor deal time remaining:|88dd4fc622adf112c9df936e82cf36e0", "v": "赞助商交易剩余时间："}
 {"k": "Job Role|1429eb5c7ec85543c398df2ea7316cae", "v": "工作角色"}
@@ -2665,7 +2665,7 @@
 {"k": "Max Level Reached|aafdfe3c4482259349c54df4ab4a8901", "v": "已达到最高级别"}
 {"k": "Build Time:|f4570cffe7b31a3963a5ae2ef8ff25d6", "v": "构建时间："}
 {"k": "Cost:|69edde90a1c38b2efccc65419fc0e540", "v": "费用："}
-{"k": "None|6adf97f83acf6453d4a6a4b1070f3754", "v": "没有一"}
+{"k": "None|6adf97f83acf6453d4a6a4b1070f3754", "v": "无"}
 {"k": "Business|d6e6cb19e3b9c02f89d6cd54cfa7c613", "v": "业务"}
 {"k": "Legal|a10a9bcd450087de1ce1f80b35f44883", "v": "合法"}
 {"k": "Motorsport Legend|661c3ccadef8e7bd32e735e1fca1c4b2", "v": "赛车传奇"}
@@ -2685,7 +2685,7 @@
 {"k": "Improvement Rate|1bfb3d7eb7c383abb6884f0cf764a3df", "v": "改善率"}
 {"k": "Mechanic Relationship|5fb459f7571c31c141f1c4f77b045a95", "v": "机械关系"}
 {"k": "Teammate Morale|22432a1565618699083d87bda937efa0", "v": "队友士气"}
-{"k": "Chairman's Happiness|a79a103e1b1b398bc9aff1ea15c8389e", "v": "董事长的幸福"}
+{"k": "Chairman's Happiness|a79a103e1b1b398bc9aff1ea15c8389e", "v": "董事长满意度"}
 {"k": "Potential|05ed0c94c83deab8644261bafc5de268", "v": "潜在"}
 {"k": "Desired Wins|4ec4c6a878424257a9bb0183c56147a7", "v": "期望的胜利"}
 {"k": "Desired Earnings|e7ab17532a68b4d1c59686e00d977152", "v": "期望收益"}
@@ -2727,7 +2727,7 @@
 {"k": "Only applies when driving in GT Series.|b6640dff522087fc603d2eecae52913a", "v": "仅适用于在GT系列中驾驶时。"}
 {"k": "Driver will retire very soon.|a20bfda7010caa5f4a68fa424d7b6141", "v": "司机很快就要退休了。"}
 {"k": "Driver provides +1 voting power at the start of each season.|a947d3be386b40837e14837a31323bb0", "v": "车手在每个赛季开始时提供+1的投票权。"}
-{"k": "Driver's morale heavily influnces the chairman's happiness.|59dea3ad885737bd1c8e31768de50b8b", "v": "司机的士气严重地影响着董事长的幸福。"}
+{"k": "Driver's morale heavily influnces the chairman's happiness.|59dea3ad885737bd1c8e31768de50b8b", "v": "车手的士气会显著影响董事长的满意度。"}
 {"k": "This driver can now be hired into the Endurance series.|23c4c00dadbdfa1f4eac31c2300894e1", "v": "现在，这名车手可以被雇佣到耐力系列中。"}
 {"k": "This driver can now be hired into the GT series.|f8f5fe78acb63ec6098180682481b2eb", "v": "这名车手现在可以受雇到GT系列。"}
 {"k": "Driver's Optimal Zone is increased by 10%.|ffc82e39c3f876100909cd98b765a8a0", "v": "驾驶者的最佳区域增加10%。"}
@@ -2770,10 +2770,10 @@
 {"k": "2.2 seconds|8033c5b1fc123afce3a035f05d700cbe", "v": "2.2秒"}
 {"k": "Part Manufacturing|6bfa97699ae553ca23f094b3b963c928", "v": "零件制造"}
 {"k": "No restrictions|da1c8e7d35f4a28e5fcc4076bc8849db", "v": "没有限制"}
-{"k": "Spec engines|8075a20344e0032ed69d50332a5fbf46", "v": "规格发动机"}
-{"k": "Spec front and rear wings|7c262327076f82469b84e0c19d23e8a0", "v": "前后翼子板规格"}
-{"k": "Spec spoilers|62920d972d467bb656b6a0cae940f79c", "v": "规范扰流板"}
-{"k": "Spec Noses, Rear Wings and Engines|5d2e3b69591c564d196c6601e1a9dd10", "v": "前鼻、尾翼和发动机规格"}
+{"k": "Spec engines|8075a20344e0032ed69d50332a5fbf46", "v": "统一规格引擎"}
+{"k": "Spec front and rear wings|7c262327076f82469b84e0c19d23e8a0", "v": "统一规格前后翼"}
+{"k": "Spec spoilers|62920d972d467bb656b6a0cae940f79c", "v": "统一规格扰流板"}
+{"k": "Spec Noses, Rear Wings and Engines|5d2e3b69591c564d196c6601e1a9dd10", "v": "统一规格前鼻、尾翼和发动机"}
 {"k": "Stop Watching. Start Winning. Take Control.|d7bfc7c308adc5d68d816c9ecd457875", "v": "停止观望。开始胜利。掌控全局。"}
 {"k": "Take Control.|2d3c074256b22e03b9f8522ca3e11241", "v": "掌控一切。"}
 {"k": "Build the team|7fc906f90193cc22d42c091d1fee4e2e", "v": "建立团队"}
@@ -2805,7 +2805,7 @@
 {"k": "Track Confidence|cb72674ad6d3f3f7aa5e0d8056679040", "v": "跟踪可信度"}
 {"k": "Driver Traits|8441afd8f435eed930665d44469356b3", "v": "驱动因素特征"}
 {"k": "Compare|7eece51cf3938103677db7a5051ef8f5", "v": "比较"}
-{"k": "Renew Contact|1a4bc8cb88a27da57f4c596af1286de0", "v": "续订联系人"}
+{"k": "Renew Contact|1a4bc8cb88a27da57f4c596af1286de0", "v": "续签合同"}
 {"k": "Cost to Break Contract|7c9fbfd9eaa9e972bb641c408dfd4f42", "v": "违约成本"}
 {"k": "Cost Per Race|9eab521f110ec905ba610928f360949d", "v": "每场比赛的成本"}
 {"k": "Breakdown of Budgets for the Season|d13202502cd361c4dd694cb8665132ad", "v": "赛季预算明细"}
@@ -3141,7 +3141,7 @@
 {"k": "Edit Appearance|cb091f99f4161c12771557d159aeeef5", "v": "编辑外观"}
 {"k": "Season Objective - Teams' Championship|c9931b39fba41b2e5c63e3afd0dda491", "v": "赛季目标-球队冠军"}
 {"k": "Currently Deciding|4ea80fea5c41a2607ccccef02af7821f", "v": "当前决定"}
-{"k": "Player Stats|f5d3946090e08e87f4dc31f2516a25e3", "v": "球员统计"}
+{"k": "Player Stats|f5d3946090e08e87f4dc31f2516a25e3", "v": "经理统计"}
 {"k": "Available Jobs|03b87a1cb3ae245d04619e449823ad9d", "v": "可用作业"}
 {"k": "Team Principal's Job Security|2f8df2ca8aec93491b31d0d5d1e2404d", "v": "车队领队职位保障"}
 {"k": "Job Applications|648709179dfff7a37a79ae67b589d10f", "v": "工作申请"}
@@ -3152,7 +3152,7 @@
 {"k": "Show Drivers|01ce9324e105b955ef3ca8268e3be95e", "v": "显示驱动程序"}
 {"k": "Car 1 - Add Driver|a742a336c03683dc6096039db5417325", "v": "汽车1-添加驾驶员"}
 {"k": "Car 2 - Add Driver|fe8680936e71b2fb63ae0797786feaf4", "v": "汽车2-添加驾驶员"}
-{"k": "Fuel Burn|87bb23815e78f1d8c90e06cc40131b31", "v": "燃料燃烧"}
+{"k": "Fuel Burn|87bb23815e78f1d8c90e06cc40131b31", "v": "燃油消耗"}
 {"k": "Softer tyres give the best overall grip, but wear more quickly|3a7077a0ede53c7af21d5887cb28031b", "v": "较软的轮胎提供最佳的整体抓地力，但磨损更快"}
 {"k": "Objective|40b796b77b40775e1361ce398a9a783c", "v": "目的"}
 {"k": "Sponsor Select|20cd7329654dac67ce289ae993c75a37", "v": "赞助者选择"}
@@ -3164,7 +3164,7 @@
 {"k": "Post Race Profit/Loss|1120487c16d50c9811d21aa92bdb26a5", "v": "赛后损益"}
 {"k": "Tyre Status|28fc72ddf4273bc9ca8c1f31c61f1c91", "v": "轮胎状态"}
 {"k": "Auto Pick|820c3e0021d67c9edf65be57f524b5ec", "v": "读启"}
-{"k": "Fit Parts|8733f522eeab35b00067fefa3c4211a8", "v": "式零件"}
+{"k": "Fit Parts|8733f522eeab35b00067fefa3c4211a8", "v": "安装零件"}
 {"k": "Car Status|9d18c65bd00170a4178c4cec141c7598", "v": "轿厢状态"}
 {"k": "Setup Opinion|21139dd558680a42c040147df2c1680c", "v": "调校意见"}
 {"k": "Next Event|f9b3ac9bd5407759486d8dde31ece9eb", "v": "下次活动"}
@@ -3198,8 +3198,8 @@
 {"k": "Base|095a1b43effec73955e31e790438de49", "v": "基地"}
 {"k": "Current Best|bdd49901b0f5a646c74bac6c65717d53", "v": "当前最佳"}
 {"k": "Red Zone|b7465f63af9bf8c46a300069a1da6014", "v": "红区"}
-{"k": "Spec Part|d6d641cfbd12aa118429451e02eb81c4", "v": "等级库零件"}
-{"k": "You cannot upgrade spec parts.|84ae16247f0f591cf9578d680ae45f57", "v": "不能升级等级库零件。"}
+{"k": "Spec Part|d6d641cfbd12aa118429451e02eb81c4", "v": "统一规格部件"}
+{"k": "You cannot upgrade spec parts.|84ae16247f0f591cf9578d680ae45f57", "v": "不能升级统一规格部件。"}
 {"k": "Running Race Events|f2aa8c47d0fa8b0e4f05e1b4b315f0e7", "v": "跑步赛事"}
 {"k": "Current Rules|a2f769d65dd9fee68174c5bf49ad8fe0", "v": "现行规则"}
 {"k": "View Season Calendar|016ef881fdae3a5178db6c6b5d82f36b", "v": "查看赛季日历"}
@@ -3440,7 +3440,7 @@
 {"k": "Qualifying Ending|8f223e66171ce558acd9e54e5933632f", "v": "排位赛结束"}
 {"k": "Race Ending|642c0ebc5e5c18d0690a501ead0adbd2", "v": "比赛结束"}
 {"k": "Fastest|90fd7fdf6f41406a75e5265b9583bb4e", "v": "最快"}
-{"k": "Off Target|3e57f77a85aa8896be70dd70cf344a2f", "v": "偏离目标"}
+{"k": "Off Target|3e57f77a85aa8896be70dd70cf344a2f", "v": "未达标"}
 {"k": "Making some strategic choices before the race starts could give you an edge in the first few corners.|e818913332d146db28385b606313f540", "v": "在比赛开始前做出一些战略性的选择可以让你在前几个弯道中占据优势。"}
 {"k": "Fired Up!|0d49947acd78e76c43f1edb002be9a21", "v": "第1035章火了！"}
 {"k": "Built:|97b7a9ee9ea994b67edc1fd5d75bd331", "v": "建造："}
@@ -3561,7 +3561,7 @@
 {"k": "{DilemmaPart} risk level: {DilemmaPartRiskIncrease}|c0fa36a1f9bcb1feb1942e2ea406c08b", "v": "{DilemmaPart}风险等级：{DilemmaPartRiskIncrease}"}
 {"k": "Mechanics pit stop ability: {DilemmaMechanicPitStop}|2f0d3fa003b6418de2541fa8c712cc94", "v": "机修工进站能力：{DilemmaMechanicPitStop}"}
 {"k": "{Subject:Name} Morale: {DilemmaMoraleChange}|1beb6a174a972719b71bf6ec01a5c3fd", "v": "{Subject:Name}士气：{DilemmaMoraleChange}"}
-{"k": "Chairman's Happiness: {DilemmaChairmanHappinessChange}|344f516c11eba7987b4f6805ee297973", "v": "董事长的幸福感：{DilemmaChairmanHappinessChange}"}
+{"k": "Chairman's Happiness: {DilemmaChairmanHappinessChange}|344f516c11eba7987b4f6805ee297973", "v": "董事长满意度：{DilemmaChairmanHappinessChange}"}
 {"k": "Staff Morale: {DilemmaMoraleChange}|fce0c569188d43ef6e900251999c07f1", "v": "员工士气：{DilemmaMoraleChange}"}
 {"k": "Fire {Subject:Name}|6149455c67e5cb1db3a4c44dbde963a0", "v": "激发{Subject:Name}"}
 {"k": "Gain {DilemmaPart}|2ed7e19ba12238c646a463ec999da99e", "v": "增益{DilemmaPart}"}
@@ -3605,7 +3605,7 @@
 {"k": "Perfect Your Strategy|a69f642b596f1c7aa4768be513e0d325", "v": "完善您的战略"}
 {"k": "Practice, Qualifying and Race|b51d626521f16cea93bf06148d9c4ab8", "v": "练习、排位赛和正赛"}
 {"k": "{PlayerTargetPosition} or above|0da8b032224c62b189728b3f3209641f", "v": "{PlayerTargetPosition}或以上"}
-{"k": "On Target|587e502d4cba6c6cf935dc82332f1e9a", "v": "符合目标"}
+{"k": "On Target|587e502d4cba6c6cf935dc82332f1e9a", "v": "达标"}
 {"k": "Below Target|47ab5346afebdfd3719e456a0b47007d", "v": "低于目标"}
 {"k": "In championship|688e6d46cc42637fbcc124b335bf3d0e", "v": "在冠军"}
 {"k": "Next Race in|43f6a223a1e09e4e6b2f33b93152a59b", "v": "下一场比赛"}
@@ -3690,7 +3690,7 @@
 {"k": "Team Marketability|a405891336b7a253225c2e0ae0cd0139", "v": "团队营销能力"}
 {"k": "New Unlock|4484c3315f812d198f277119e919d41f", "v": "新葡京"}
 {"k": "Total Awarded to Date|7521e1764f161a4a4f33459e0be7cbbe", "v": "迄今为止授予的总数"}
-{"k": "Home Bonus|d25e8624bacdb2e0e7ddd5dc750649cc", "v": "家奖金"}
+{"k": "Home Bonus|d25e8624bacdb2e0e7ddd5dc750649cc", "v": "主场奖金"}
 {"k": "Fixed Payment Per Race|f89d446a68fea4b95426fdcf848fc27d", "v": "每场比赛固定付款"}
 {"k": "Bonus Pool (Qualifying and Race)|8f20009b1aa14b6ec75501a9e95db093", "v": "奖金池（排位赛和比赛）"}
 {"k": "Origin|3edf8ca26a1ec14dd6e91dd277ae1de6", "v": "起源"}
@@ -3746,7 +3746,7 @@
 {"k": "{HQsBuilding:BuildTime} Weeks |988c0b44ad43cc1b909ea61bb1ef2df9", "v": "{HQsBuilding:BuildTime}周"}
 {"k": "{HQsBuilding:UpgradeTime} Weeks |7bcae40309984d3d5edb9d6ac973e274", "v": "{HQsBuilding:UpgradeTime}周"}
 {"k": "Your setup is outside of your mechanic's recommendation!|645c53f92842447d8ecde60eff373c84", "v": "你的调校超出了机械师的建议范围！"}
-{"k": "Dilemma|9e6eddf9fea8ddb40261426a1a542f65", "v": "两难问题"}
+{"k": "Dilemma|9e6eddf9fea8ddb40261426a1a542f65", "v": "两难事件"}
 {"k": "Ignore|fd038fc7f319e48f3115d92bf5bdbef9", "v": "忽略"}
 {"k": "Opposition Driver|4185f05b3bcd0c2df955ee961bf025d6", "v": "反对派车手"}
 {"k": "Warning: You have no changes queued!|193374a24aa3483cf2a48b57a7bca68f", "v": "警告：您没有排队的更改！"}
@@ -3776,7 +3776,7 @@
 {"k": "All Pit Crew Stats: {DilemmaBonus}|1624d90b7e8a3a055a1173bf95f9c497", "v": "进站团队全部属性：{DilemmaBonus}"}
 {"k": "{DilemmaSubject} Morale: {DilemmaBonus}|dc69d68a3300b6a97b49a40fd6a60fa7", "v": "{DilemmaSubject}士气：{DilemmaBonus}"}
 {"k": "{Sender:Name} Morale: {DilemmaBonus}|a3514b566804c700ef55a4b4c3ec10c7", "v": "{Sender:Name}士气：{DilemmaBonus}"}
-{"k": "Chairman's Happiness: {DilemmaBonus}|da80d401b0125351a18fef8d74ca55c3", "v": "董事长的幸福感：{DilemmaBonus}"}
+{"k": "Chairman's Happiness: {DilemmaBonus}|da80d401b0125351a18fef8d74ca55c3", "v": "董事长满意度：{DilemmaBonus}"}
 {"k": "Morale: {DilemmaBonus}|e787a5e76d5c415a75eaf6bfa9b1be3a", "v": "士气：{DilemmaBonus}"}
 {"k": "Fire {DilemmaSubject}|b10f5b31ead3baa1c75815d9816c904e", "v": "激发{DilemmaSubject}"}
 {"k": "{Part} Risk Level: {DilemmaBonus}|9966b1b307032eef444807a2aba1ac65", "v": "{Part}风险级别：{DilemmaBonus}"}
@@ -3832,7 +3832,7 @@
 {"k": "{CircuitName} GP is in progress|4fe846d6340afb0f033dabfd704f691b", "v": "{CircuitName}GP正在进行中"}
 {"k": "{WeeksUntilRace} Weeks until the {CircuitName} GP begins|cfbb1c460388b91a615d9a637bdd643f", "v": "{WeeksUntilRace}距离GP开始的{CircuitName}周数"}
 {"k": "{WeeksUntilRace} Week until the {CircuitName} GP begins|a06720450fda8f1284ccf4dba8a9e278", "v": "{WeeksUntilRace}距离GP开始的{CircuitName}周"}
-{"k": "{WeeksUntilRace} Days until the {CircuitName} GP begins|0ba32ba92bcd6f257578c999e8eea52b", "v": "{WeeksUntilRace}距离{CircuitName} GP开始的天数"}
+{"k": "{WeeksUntilRace} Days until the {CircuitName} GP begins|0ba32ba92bcd6f257578c999e8eea52b", "v": "距离{CircuitName}大奖赛开始还有{WeeksUntilRace}天"}
 {"k": "{WeeksUntilRace} Day until the {CircuitName} GP begins|152c581d0909f5226ab49a6bada7d143", "v": "{WeeksUntilRace}GP开始前的{CircuitName}天"}
 {"k": "{TrackGuideLaps} ({TrackGuideLapLength} Miles)|9e2c82c7a91c947cd76dc80889378560", "v": "{TrackGuideLaps}（{TrackGuideLapLength}英里）"}
 {"k": "Unlock Requirements:|68015450121820c503228cb8834be516", "v": "解锁要求："}
@@ -3976,7 +3976,7 @@
 {"k": "{Number} DAYS|2e97aa513278acce25ceaab6cb6e7be1", "v": "{Number}天"}
 {"k": "{Number} DAY|8b790c1e58da7f0b69e4544c4003f647", "v": "{Number}天"}
 {"k": "None Available|38ce64ff1a905ac57c5e6ed6c2f3c467", "v": "无可用项"}
-{"k": "DILEMMA|51da0ff5b097032e733a020cf793f100", "v": "两难问题"}
+{"k": "DILEMMA|51da0ff5b097032e733a020cf793f100", "v": "两难事件"}
 {"k": "{Number} Events|0bc645295a35af99181375354291da83", "v": "{Number}事件"}
 {"k": "{Number} Locations|ca14af1e5bf8ce0f9adeaaa9ef93eb42", "v": "{Number}位置"}
 {"k": "Toggle small world detail such as tents, car parks and street lights. \n\nTurn off to <b>improve performance</b>.|613283ab81b54c7d40deed8cb6f6352b", "v": "切换小世界细节，如帐篷、停车场和路灯。\n\n关闭以<b>提高性能</b>。"}
@@ -4029,7 +4029,7 @@
 {"k": "Build Scouting Facility|0b3fd3eb9140ef4d6aecbfdd875c6ad3", "v": "建造侦察设施"}
 {"k": "Upgrade Scouting Facility to Level {Number}|8b09e7df37e37e584e45ba266af00eb6", "v": "将侦察设施升级到级别{Number}"}
 {"k": "{Number} - {Number2} laps|0321b4f5a168a8965a2ae7fdabf3e776", "v": "{Number}- {Number2}圈"}
-{"k": "This is a Spec Part. You can't upgrade this part.|912f590a5088c01dd82b06745144d337", "v": "这是规格部件。您不能升级此部件。"}
+{"k": "This is a Spec Part. You can't upgrade this part.|912f590a5088c01dd82b06745144d337", "v": "这是统一规格部件，不能升级。"}
 {"k": "Slot Locked|9bde2ff4d2726979511fdf8b4dcc9123", "v": "插槽已锁定"}
 {"k": "Unlocked on next iteration of design|ffabaac14d62eb47eb9cef2b71a26eb7", "v": "在下一次设计迭代时解锁"}
 {"k": "Unlocked on second iteration of design|3ac0591781e10270dcd285dd04da6ffe", "v": "在第二次设计迭代时解锁"}
@@ -4483,7 +4483,7 @@
 {"k": "Mistake|d8243f81fd0698025cf327e765d2ad4d", "v": "错误"}
 {"k": "Top 28 Drivers|fca708f72755c71afafa40cd8ce64a79", "v": "前28名驱动程序"}
 {"k": "I'm not joining a team in {TheChampionship}!|47471ae4e9945d1048df4298e6d68354", "v": "我不在{TheChampionship}中加入团队！"}
-{"k": "Free Agent|fa756e05ad47a6aa9709ead09ac60ed2", "v": "自由球员"}
+{"k": "Free Agent|fa756e05ad47a6aa9709ead09ac60ed2", "v": "待业车手"}
 {"k": "I want to join a team in a higher championship!|b3ad3be71f38b5fdf6424614b4bb34b2", "v": "我想加入一支更高级别的球队！"}
 {"k": "Forced to go to race as a reserve|3481e288e13b41eca281fdd0841bac94", "v": "被迫作为储备车手参赛"}
 {"k": "Completed race while contracted as reserve|31485f61bdee5b1c7943b58c734cbe56", "v": "以储备车手合同完成比赛"}
@@ -4535,7 +4535,7 @@
 {"k": "Pick the best option for your PC.|2173ff60e3c847c72898b3f898ffa530", "v": "为您的PC选择最佳选项。"}
 {"k": "Change Viewpoint|e67c361aa0e0462b3be1fa0fa147ac9c", "v": "更改视点"}
 {"k": "Toggle between a top-down or 3D viewpoint.|aa58cd354efd853105bb0b4c7c9886ec", "v": "在自上而下或三维视点之间切换。"}
-{"k": "Spec Mode Changes|47ffea86ae3f918cf11070f00904b3f3", "v": "规格模式变更"}
+{"k": "Spec Mode Changes|47ffea86ae3f918cf11070f00904b3f3", "v": "统一规格模式变更"}
 {"k": "Your changes have been applied, but 3D mode will not take effect until the next loading screen.|8b349d112af9bf4d4a50237db0c94652", "v": "您的变更已套用，但3D模式要等到下一个载入画面才会生效。"}
 {"k": "Car Screen|9079c8cba12ecb9a77ac52ca2a402f74", "v": "车载屏幕"}
 {"k": "Welcome to the car screen! This is where we will develop and improve the car.|f6d5120379ecda056495912f28ae9732", "v": "欢迎来到汽车屏幕！这是我们将开发和改进汽车的地方。"}
@@ -4555,7 +4555,7 @@
 {"k": "Spoiler|f7115e4891ab41c009017e95f47eb6e9", "v": "扰流板"}
 {"k": "Due to the Three Stage Qualifying rules, tyre choice has been locked by the GMA.|22e8d9b1d9665035cac62e7ba1554863", "v": "由于三阶段排位赛规则，轮胎的选择已被锁定的GMA。"}
 {"k": "As your driver made it through to Q3, they must start the race on the tyres with which they set their fastest time in Q2.|9cd0f4e91f17c89231c4274ea88725cd", "v": "当你的车手晋级第三季度时，他们必须使用在第二季度创造最快成绩的轮胎开始比赛。"}
-{"k": "GMA Rules and Regulations|674cb17ad04d99b2194bb5b8b933f2c8", "v": "全球海洋环境状况评估规则和条例"}
+{"k": "GMA Rules and Regulations|674cb17ad04d99b2194bb5b8b933f2c8", "v": "GMA规则与条例"}
 {"k": "GMA Qualification Rules and Regulations|3c373acd2db79024c354c4849a7c3907", "v": "GMA排位赛规则和规定"}
 {"k": "Top 10 Shoot Out|1df9e6a87c6ba331e7dfd56da3b29e6c", "v": "前10名投篮命中率"}
 {"k": "Request Additional Funds|22cebe89a5dd495a0bf4aab1582c0594", "v": "申请额外资金"}
@@ -4649,7 +4649,7 @@
 {"k": "You're going to need to be doing a bit better than this if you want to get some more money out of me… No!|2b87cfc43a58cbdcc7026651670a18d9", "v": "如果你想从我这多弄点钱你得做得更好一点...不！"}
 {"k": "Accept Funds|74c19e84855f33a323c86c5c3a96d3cb", "v": "接受资金"}
 {"k": "Cancel Request|fa682e5a48ee8c2dd413d3aed0d4a922", "v": "取消请求"}
-{"k": "-{Number}% Chairman Happiness|2c0c9aaae9231442c9bee0c5867520f0", "v": "-{Number}%主席幸福"}
+{"k": "-{Number}% Chairman Happiness|2c0c9aaae9231442c9bee0c5867520f0", "v": "-{Number}% 董事长满意度"}
 {"k": "Vote Proposal|b4d3618e2f5055ae7cf4c1bafc3fb893", "v": "投票建议"}
 {"k": "Stage|64c6da2436465d11573858d46056b95d", "v": "阶段"}
 {"k": "Choose a Rule|e49e47d221b1d3143860cdbe10ef6b50", "v": "选择一个规则"}
@@ -5033,12 +5033,12 @@
 {"k": "View Setup Preference|0d2f18e8ba376ec966954af430e03829", "v": "查看调校偏好"}
 {"k": "Average Lap Times\n\nIn this session, you must choose two drivers per car to take to the track. Their fastest laptimes will be averaged by the GMA. The fastest average lap will take pole position.|bdfd3a1fe651846ec0b32746e9866134", "v": "平均单圈时间\n\n在此环节中，您必须为每辆赛车选择两名车手参加比赛。GMA将计算他们的最快单圈时间的平均值。最快的平均单圈时间将获得杆位。"}
 {"k": "Your Drivers|6a75ece30147045ac67b0d554a8cd6f5", "v": "您的驱动程序"}
-{"k": "Mistake chance:|4f66df1de8daf77f0d80931659d834b0", "v": "错误的机会："}
+{"k": "Mistake chance:|4f66df1de8daf77f0d80931659d834b0", "v": "失误率："}
 {"k": "Swap|8778f5cc5ee1685fb97ad92e33e63225", "v": "交换"}
 {"k": "Hire|012706ea3b17c3da50412ae96fc315e4", "v": "雇佣"}
-{"k": "F Jack|62118a7b8f1dd112c73ee02267bd84d8", "v": "F杰克"}
-{"k": "R Jack|e64197fcf27c8606d431937a9adf156e", "v": "R杰克"}
-{"k": "Fixing|e55d10b5aeb712aa9fb6bed6c19d41a9", "v": "固定"}
+{"k": "F Jack|62118a7b8f1dd112c73ee02267bd84d8", "v": "前千斤顶"}
+{"k": "R Jack|e64197fcf27c8606d431937a9adf156e", "v": "后千斤顶"}
+{"k": "Fixing|e55d10b5aeb712aa9fb6bed6c19d41a9", "v": "维修"}
 {"k": "Mistakes|abbf48098399110ac6a5e52c590fc934", "v": "错误"}
 {"k": "Pit Crew Swapped|97d6171eecf9049c24de38329cb89932", "v": "已更换进站团队成员"}
 {"k": "Managing Pit Crew|f9ba7750f12efddf490fc516c32c167d", "v": "进站团队管理"}
@@ -5049,7 +5049,7 @@
 {"k": "Close and Turn Off Auto Manage|8390656ef6bbb4947a893eea5fe38d57", "v": "关闭和关闭自动管理"}
 {"k": "Swapped|ed468ac0a6b65552a6f089df68e1c08e", "v": "交换"}
 {"k": "Find new pit crew|cb2865b724fd917c09e2191f3aa2c4fe", "v": "找新的维修队"}
-{"k": "Mistake Chance|80e8d5f8906c116a43de626fb6ea4b12", "v": "错误的机会"}
+{"k": "Mistake Chance|80e8d5f8906c116a43de626fb6ea4b12", "v": "失误率"}
 {"k": "Pit Crew Hiring|b983d6300716ed34749f8d47188593b2", "v": "进站团队招聘"}
 {"k": "Make some additions to your pit crew. |3be5277042ddc4c53ef133c2cdd0b239", "v": "为你的进站团队增加一些人手。"}
 {"k": "Run Wides|28a8bc83e539dace95542b6a16047ef9", "v": "奔跑吧"}
@@ -6416,7 +6416,7 @@
 {"k": "A deal to swap votes between GMA members {RumourPoliticianName} and {TargetPoliticianName}. Such deals involve a trading a vote that one party does not care about for a more important vote in a later debate.|ff8ca602de39ae8c7487515f2a55eddf", "v": "在GMA成员{RumourPoliticianName}和{TargetPoliticianName}之间交换选票的交易。此类交易涉及将一方不关心的选票交换为稍后辩论中更重要的选票。"}
 {"k": "\"We've long suspected that deals of this type were happening,\" said ex-Team Principal {ExTeamPrincipal:Name}. \"It just hurts to see it confirmed.\"|fb0c0c08f0a521e80826f2724f6c7f50", "v": "“我们一直怀疑这类交易正在发生，”前车队领队{ExTeamPrincipal:Name}说。“看到这一点得到证实令人痛心。”"}
 {"k": "The two members will not be ejected from the GMA, but will surely suffer some manner of loss of face. \"Their names will be poison for a while,\" confirmed an anonymous GMA member.|984d2aadbbeee851c2d845c5bf602d0f", "v": "这两名成员不会被驱逐出GMA，但肯定会遭受某种形式的丢脸。“他们的名字将是毒药一段时间，”证实了一个匿名的GMA成员。"}
-{"k": "{VoteTopic} on the agenda at the GMA|12fa884bec20b544eda09e8c9cfe0779", "v": "{VoteTopic}在全球海洋环境状况评估的议程上"}
+{"k": "{VoteTopic} on the agenda at the GMA|12fa884bec20b544eda09e8c9cfe0779", "v": "{VoteTopic}已列入GMA议程"}
 {"k": "Next Wednesday, {President:Name} and the ten {Championship:Name} team principals will be debating whether or not {VoteTopic} should be implemented next season.|fcee1f7db559063780fb3683f87a94dd", "v": "下周三，{President:Name}和十个{Championship:Name}车队领队将讨论下赛季是否应实施{VoteTopic}。"}
 {"k": "If the rule change does get approved by the GMA, it would likely prove to be quite challenging for {ChallengedTeam:ColouredName}.|1d6fea0fe5dd872e1a66fdb519c247e9", "v": "如果规则更改确实得到GMA的批准，则对{ChallengedTeam:ColouredName}来说可能相当具有挑战性。"}
 {"k": "\"{VoteTopic} would be brilliant for {BenefittedTeam:ColouredName},\" said ex-Team Principal {ExTeamPrincipal:Name}. \"I'm sure that they'll be doing everything that they can behind the scenes to make sure it gets passed.\"|b2197cee296a828bf046bacea6bd0a94", "v": "“{VoteTopic}对于{BenefittedTeam:ColouredName}来说是非常好的，”前车队领队{ExTeamPrincipal:Name}说。“我相信他们会在幕后尽一切努力确保它获得通过。”"}
@@ -7032,7 +7032,7 @@
 {"k": "{SubjectTeam:Name} have given their car a fresh lick of paint, and will roll out their new livery in the coming race in {NextRace:Name}.|66a100c16dd03be9d0a56045e99e8c68", "v": "{SubjectTeam:Name}已经给他们的车刷了一层新漆，并将在{NextRace:Name}的下一场比赛中推出他们的新制服。"}
 {"k": "The redesign has cost the team somewhere in the region of {LiveryChangeCost}, but was done at the insistence of team manager {SubjectTeam:Manager}.|80c3261d8d7655e50b0b4964cf5e19f1", "v": "重新设计使团队花费了{LiveryChangeCost}左右的成本，但这是在团队经理{SubjectTeam:Manager}的坚持下完成的。"}
 {"k": "\"{SubjectTeam:Name} will definitely see a short term marketing boost from changing their livery,\" said former {Championship:Name} boss {ExManager:Name}. \"These column inches all help!\"|c9266bb4f889809289c23cfb1726ded5", "v": "前{Championship:Name}老板{ExManager:Name}说：“{SubjectTeam:Name}肯定会从改变他们的制服中看到短期的营销提升。这些列英寸都有帮助！”"}
-{"k": "Induction into the GMA|f0c80fe59b77cb91fc3a678a84b3c5a2", "v": "全球海洋环境状况评估简介"}
+{"k": "Induction into the GMA|f0c80fe59b77cb91fc3a678a84b3c5a2", "v": "入选GMA"}
 {"k": "As one of the Team Principals of {TheChampionship}, you are now a fully accredited member of the Global Motorsport Association (GMA).|2741dd68a4b0c9491667321fa159859a", "v": "作为{TheChampionship}的车队领队之一，您现在是全球赛车运动协会（GMA）的完全认可会员。"}
 {"k": "This means that you will be called upon to vote on potential Rule Changes a few times per year. These decisions should not be taken lightly, as each rule change can impact the championship in multiple ways.|e1a5c87abc4fd124389680c53b94af0a", "v": "这意味着您将被要求每年对潜在的规则更改进行几次投票。这些决定不应掉以轻心，因为每个规则更改都可能以多种方式影响锦标赛。"}
 {"k": "If you choose to abstain from a vote, you will 'save up' that vote for another time. This allows teams to focus on their own priority rules.|1f1a7576782c9c54802cd934abf9191f", "v": "如果你选择弃权，你将把那张票“保存”到下一次。这允许团队专注于他们自己的优先规则。"}
@@ -7217,14 +7217,14 @@
 {"k": "Former {Championship:Name} drivers have been calling for Driver Aids to be banned from {TheChampionship} and, next week, the GMA will meet to discuss the rule change.|474145f9e85147b58c2222051a751172", "v": "前{Championship:Name}名驾驶员一直呼吁从{TheChampionship}起禁止使用驾驶辅助工具，下周，GMA将开会讨论规则更改。"}
 {"k": "\"If we go back to a day when the drivers made more of an impact on the car's performance, I'm sure that fans would be happy,\" said Ex-Driver {ExDriver:Name}. \"Sport is all about the human element. I mean, without drivers, would people still watch {TheChampionship}?\"|55c67db343f091d16b780bc09dfd3302", "v": "“如果我们回到车手对赛车性能产生更大影响的那一天，我相信车迷们会很高兴，”前车手{ExDriver:Name}说。“体育运动完全是关于人的因素。我的意思是，没有车手，人们还会看{TheChampionship}吗？”"}
 {"k": "If the ban is approved, then one consequence might be that teams place more emphasis on signing the top drivers, and a number of current {ChampionshipAcronym} drivers are reportedly in favour of the rule change, as you might expect.|64af7bdeb0b254b42f1497abb5d38ab0", "v": "如果禁令获得批准，那么一个后果可能是车队更加重视签下顶级车手，并且据报道，一些当前的{ChampionshipAcronym}车手支持规则更改，正如您所料。"}
-{"k": "Spec {Parts} on the agenda for GMA|1ac2dcb0a0f22a797fb1ea238004d261", "v": "GMA议程上的规范{Parts}"}
-{"k": "The ten team principals of {TheChampionship} will be meeting next week to mull over the merits of Spec {Parts}.|79230dc40c2158a97850da085add0991", "v": "{TheChampionship}的十个车队领队将于下周开会，仔细穆尔规范{Parts}的优点。"}
-{"k": "The potential rule change would see the teams' current {Parts} replaced with a standard, GMA-approved {Part}.|27bae8bbe0c7f038e6bf00b2db91e2bc", "v": "潜在的规则更改将使团队的当前{Parts}替换为标准的、经GMA批准的{Part}。"}
+{"k": "Spec {Parts} on the agenda for GMA|1ac2dcb0a0f22a797fb1ea238004d261", "v": "GMA议程将讨论统一规格{Parts}"}
+{"k": "The ten team principals of {TheChampionship} will be meeting next week to mull over the merits of Spec {Parts}.|79230dc40c2158a97850da085add0991", "v": "{TheChampionship}的十位车队领队下周将开会，商讨统一规格{Parts}的优点。"}
+{"k": "The potential rule change would see the teams' current {Parts} replaced with a standard, GMA-approved {Part}.|27bae8bbe0c7f038e6bf00b2db91e2bc", "v": "这项可能的规则变更将把车队目前使用的{Parts}换成符合统一规格、经GMA认证的{Part}。"}
 {"k": "Some around the paddock seem to think that it would be quite a loss to see {Part} development stopped, with technical expert {TechnicalExpert:Name} telling us: \"I hate the idea of limiting the teams' ability to improve. Motorsport is as much about the technology as anything else.\"|6995e18c1329d01cb415dac28e6bdecd", "v": "围场周围的一些人似乎认为，看到{Part}开发停止将是一个巨大的损失，技术专家{TechnicalExpert:Name}告诉我们：“我讨厌限制车队改进能力的想法。赛车运动与技术一样重要。”"}
 {"k": "{Part} development back for {NextYear}?|27146bb10c28e52b33fcd493e2344b84", "v": "{Part}开发返回{NextYear}？"}
 {"k": "Next week, GMA bosses will be voting on a return for {Part} development in the {NextYear} season.|80ce77900ad70efb74ccb1c3f1ad0966", "v": "下周，GMA老板将投票决定{NextYear}赛季{Part}开发的回报。"}
 {"k": "\"It's high time we talked about allowing {Part} development again,\" said former Team Principal {ExManager:Name}. \"Motorsport is all about pushing technology, and it's silly that we've limited the sport in this way.\"|78ec214607053bbdf428443f87ed56ea", "v": "“现在是我们再次讨论允许{Part}开发的时候了，”前车队负责人{ExManager:Name}说。“赛车运动就是要推动技术发展，我们以这种方式限制这项运动是愚蠢的。”"}
-{"k": "Others disagree, saying that the racing is closer, and that the lowered costs inherent with spec parts would make {TheChampionship} more competitive.|e80da1b972b14b60f78e66d530ed6cbc", "v": "其他人则不同意，他们认为比赛更接近，并且规格部件固有的低成本将使{TheChampionship}更具竞争力。"}
+{"k": "Others disagree, saying that the racing is closer, and that the lowered costs inherent with spec parts would make {TheChampionship} more competitive.|e80da1b972b14b60f78e66d530ed6cbc", "v": "其他人则不同意，他们认为比赛会更胶着，而且统一规格部件固有的低成本会让{TheChampionship}更具竞争力。"}
 {"k": "Qualifying back in {NextYear}?|10fc8fea5a9f90909c93c260b3472a01", "v": "在{NextYear}中恢复排位赛？"}
 {"k": "One of the most controversial statements in the history of {TheChampionship} was the decision to vote out traditional qualification.|6ee40e95d3ac6a3b31bf70e30441bf18", "v": "{TheChampionship}历史上最具争议的声明之一是投票取消传统排位赛的决定。"}
 {"k": "This coming Wendesday, {ChampionshipAcronym} bosses will be voting on whether or not to bring qualifying back.|8a3e7f32c1f1555c3c570637dc36effe", "v": "在即将到来的星期三，{ChampionshipAcronym}老板将投票决定是否恢复排位赛。"}
@@ -7262,7 +7262,7 @@
 {"k": "ERS has proven to be quite controversial, with detractors claiming that it gets away from the purity of the sport, and increases costs, making it harder for smaller teams to catch up to the big boys.|cd0ce4a250331e60b22d48cfa3ffaefc", "v": "ERS已经被证明是相当有争议的，批评者声称它远离了这项运动的纯洁性，增加了成本，使小球队更难赶上大男孩。"}
 {"k": "Legendary ex-Team Principal {ExManager:Name} disagrees, however, claiming that the ERS \"shows where motorsport should be headed. On top of that, it adds a whole new tactical side to the race.\"|047ab78976d7e8956cc5b72153ab628e", "v": "然而，传奇的前车队负责人{ExManager:Name}不同意，他声称ERS“显示了赛车运动的发展方向。最重要的是，它为比赛增加了全新的战术方面。”"}
 {"k": "Energy Recovery System to be implmented in {NextYear}?|cbdca81fd08a422513c8d2d7acc156be", "v": "要在{NextYear}中实施能量回收系统吗？"}
-{"k": "The potential addition of an Energy Recovery System (ERS) is due to be voted on by GMA members in next week's regular meeting.|5562d1bd956d3a9cc4f3aafbecdbe28a", "v": "可能增加的能源回收系统（ERS）将在下周的例会上由全球海洋环境状况评估成员投票表决。"}
+{"k": "The potential addition of an Energy Recovery System (ERS) is due to be voted on by GMA members in next week's regular meeting.|5562d1bd956d3a9cc4f3aafbecdbe28a", "v": "能量回收系统（ERS）的潜在新增方案将在下周的例会上由GMA成员投票表决。"}
 {"k": "ERS would allow the vehicle to harvest the thermal and kinetic energy produced when the car is going around the track. This energy can then be deployed in one of two ways - as a power boost, giving the car more top speed, or as a hybrid mode, allowing the car to have much greater fuel efficiency.|03f8eab5ab86853bfac4d4af9956fc44", "v": "ERS将允许车辆收集汽车在赛道上行驶时产生的热能和动能。这些能量可以通过两种方式之一进行部署-作为动力提升，使汽车拥有更高的最高速度，或者作为混合动力模式，使汽车拥有更高的燃油效率。"}
 {"k": "\"ERS would be a real gamechanger,\" said former team principal {ExManager:Name} when quizzed on the system's benefits. \"It offers a totally new strategic challenge, and represents the future of motorsport as a whole, in my view. The only downside is that the systems are quite expensive.\"|d16086d67d55e913ce43e183fa6d955d", "v": "“ERS将是一个真实的游戏规则改变者，”前车队负责人{ExManager:Name}在被问及该系统的好处时表示。“在我看来，它提供了一个全新的战略挑战，代表了整个赛车运动的未来。唯一的缺点是系统相当昂贵。”"}
 {"k": "GMA to discuss changing ERS battery size|5095e240cd466e117c81fedfea12accc", "v": "GMA讨论改变ERS电池尺寸"}
@@ -7477,7 +7477,7 @@
 {"k": "Very good|df89f42db38cece6857083dbd486bda3", "v": "非常好"}
 {"k": "Rubbish|2258974e1d370f01555fd4ae05dd8e4d", "v": "垃圾"}
 {"k": "Totally awful|9b176fabd6ac533c313b615a81e7b815", "v": "糟透了"}
-{"k": "Sponsor Happiness Update:|941645e6cf1fe10141e20ef819b1e23e", "v": "赞助商幸福更新："}
+{"k": "Sponsor Happiness Update:|941645e6cf1fe10141e20ef819b1e23e", "v": "赞助商满意度更新："}
 {"k": "Car Condition Update|19b4fa997cbdc2f3a68873362f20af8c", "v": "车况更新"}
 {"k": "Well, that really wasn't the ideal weekend from our point of view. We're going to be working on the cars for a while... |defd7cfabe05bbbf6a6e487c982cf11c", "v": "嗯，从我们的角度来看，那真的不是一个理想的周末。我们要在汽车上工作一段时间..."}
 {"k": "What went down in that race is going to set us back a day or two... |0242fcfb6acbe6fa55d453af163ce1e0", "v": "那场比赛的失败会让我们落后一两天..."}
@@ -7668,7 +7668,7 @@
 {"k": "The hospitality you offer when we're away at races is just pathetic! I mean, at least offer us some decent champagne, for pity's sake. |e3e5b3f4df315ebd4b5efc46a40c28cf", "v": "我们去看比赛时你们的热情款待真是太差劲了！我是说，至少给我们来点像样的香槟吧，看在上帝的份上。"}
 {"k": "You need to step it up or we may break off the contract.|e600af197ed4c1c0bc034385e0a9a3d4", "v": "你得加把劲，否则我们就终止合同。"}
 {"k": "{SponsorLiaison:Name}|24c280cded5b138af4dfe2d5b7e3be63", "v": "第{SponsorLiaison:Name}章"}
-{"k": "{Sponsor:Name} Sponsor Liaison|406cc29610679f01a38ab18b339b40ac", "v": "{Sponsor:Name}申办者联络"}
+{"k": "{Sponsor:Name} Sponsor Liaison|406cc29610679f01a38ab18b339b40ac", "v": "{Sponsor:Name}赞助商联络"}
 {"k": "Contract Agreed|dcd200efb1718ce23ff492f0b20de6f1", "v": "合同约定"}
 {"k": "Pleasure doing business with you earlier. The contract looks good to me.|410a6ce8d0025a127de5d93bb2736371", "v": "很高兴之前和你做生意。合同看起来不错。"}
 {"k": "I can't wait to start racing for you and {Player:Team}... Just make sure you confirm that I'm joining!|32c3b534276322f90794793880b7df77", "v": "我迫不及待地想为您和{Player:Team}开始比赛.请确保您确认我要加入！"}
@@ -7832,7 +7832,7 @@
 {"k": "{TheChampionshipUppercase} rules, which have been voted on over the course of the last year, have now become active.\n\nThis may, of course, change some of the ways in which you run your team.\n\nThe rule changes for this year are:|4cc28d33f1133e6a83ee8c560a405f58", "v": "{TheChampionshipUppercase}去年投票通过的规则现已生效。\n\n当然，这可能会改变您管理团队的某些方式。\n\n今年的规则更改如下："}
 {"k": "Well, after an entire year of voting for rule changes within {TheChampionship}, nothing got approved!\n\nThis means that the championship will run with exactly the same rules as it did last year. Rather disappointing, I have to say. I like change.|de5787c252911f5c4cea98c2f93c1c4a", "v": "好吧，在{TheChampionship}内对规则更改进行了整整一年的投票之后，没有任何内容获得批准！\n\n这意味着锦标赛将使用与去年完全相同的规则。我不得不说，这相当令人失望。我喜欢更改。"}
 {"k": "{RuleChanges}|01313f210cd582ed82ff7009f2c37add", "v": "第{RuleChanges}章"}
-{"k": "{Year} GMA Vote topics decided upon|9399b30bf4f0b181f3329d8f08530a6b", "v": "{Year}决定了全球海洋环境状况评估投票议题"}
+{"k": "{Year} GMA Vote topics decided upon|9399b30bf4f0b181f3329d8f08530a6b", "v": "{Year}年GMA投票议题已确定"}
 {"k": "After much deliberation, I've decided on the potential rule changes which we'll be voting on over the course of the year. \n\nRemember, these rules will be implemented <b>next year</b> (the {NextYear} season). \n\nThey are:|81d34341f502b25ff0b8a0f12af7900c", "v": "经过深思熟虑后，我决定对可能的规则进行更改，我们将在今年对这些更改进行投票。\n\n请记住，这些规则将在<b>明年</b>（{NextYear}赛季）实施。\n\n它们是："}
 {"k": "{#1VoteTopic} - on {#1VoteDate}\n{#2VoteTopic} - on {#2VoteDate}\n{#3VoteTopic} - on {#3VoteDate}\n{#4VoteTopic} - on {#4VoteDate}|7a0e4fef6d5b9505ff11a4708c3a517f", "v": "{#1VoteTopic}- 在{#1VoteDate}\n{#2VoteTopic} -在{#2VoteDate}\n{#3VoteTopic} -在{#3VoteDate}\n{#4VoteTopic} -在{#4VoteDate}"}
 {"k": "Happy voting!\n\n{Sender:FirstName}|cecd88606c8889f57f544c4e8095f1c6", "v": "投票愉快！\n\n{Sender:FirstName}"}
@@ -8060,7 +8060,7 @@
 {"k": "The corners around the circuit are mostly average speed, which should give an edge to any cars with good suspension - and, as luck would have it, we're the best in that area right now!|d7a6e8b5def84b7c86504cd83f1f5b8a", "v": "赛道周围的弯道大多是平均速度，这应该会给任何悬挂良好的汽车带来优势-而且，幸运的是，我们现在是这个领域最好的！"}
 {"k": "There are plenty of low speed corners on the circuit, which will be great for cars with excellent front wings - like us! The other teams will be expecing us to perform well this weekend for sure.|4d0a37784b3fc1a77943a01acfc3b8d0", "v": "赛道上有很多低速弯角，这对像我们这样拥有出色前翼的汽车来说是很好的选择！其他车队肯定会期待我们在本周末表现出色。"}
 {"k": "There are plenty of low speed corners on the circuit, which will be great for cars with excellent noses - like us! The other teams will be expecing us to perform well this weekend for sure.|440333c45668c1674c8f0fabe8df5ffe", "v": "赛道上有很多低速弯角，这对像我们这样鼻锥很好的赛车来说是很好的！其他车队肯定会期待我们在这个周末表现出色。"}
-{"k": "All of the crucial parts for this race are spec, so it should be an extremely close race.|7da0d4384100ed16149a664aaa551ceb", "v": "这场比赛的所有关键部分都是规格，所以这应该是一场非常接近的比赛。"}
+{"k": "All of the crucial parts for this race are spec, so it should be an extremely close race.|7da0d4384100ed16149a664aaa551ceb", "v": "这场比赛的所有关键部件都是统一规格的，所以这应该会是一场非常接近的比赛。"}
 {"k": "The tyre compound choices for this race are between {NextRace:Compound1}, {NextRace:Compound2} and {NextRace:Compound3}. |5f758ca940e67c2a7b422a0b8952df67", "v": "本场比赛的轮胎配方在{NextRace:Compound1}、{NextRace:Compound2}和{NextRace:Compound3}之间选择。"}
 {"k": "The tyre compound choice for this race is between {NextRace:Compound1} and {NextRace:Compound2}. |673e2f263a46457322f146d8bcedb76c", "v": "本场比赛的轮胎配方在{NextRace:Compound1}和{NextRace:Compound2}之间选择。"}
 {"k": "The tyre compounds chosen for this race are {NextRace:Compound1}, {NextRace:Compound2} and {NextRace:Compound3}. |da84943f46c77df0aa690c0ebe4472b5", "v": "本场比赛选用的轮胎配方是{NextRace:Compound1}、{NextRace:Compound2}和{NextRace:Compound3}。"}
@@ -9726,7 +9726,7 @@
 {"k": "Start Race|cc077c54752cd3f12e0b732f3e3ab510", "v": "开赛"}
 {"k": "Confirm Expenses|fd6146126791e5c0353839a29e7224af", "v": "确认费用"}
 {"k": "Equal Status Driver|bbde9b936d88d10fb3b860d8be4ba533", "v": "平等地位驱动程序"}
-{"k": "Number 1|9b1146da7e8885b360bcba1784bf6d6c", "v": "数字1"}
+{"k": "Number 1|9b1146da7e8885b360bcba1784bf6d6c", "v": "1号"}
 {"k": "Number 2|6518735ebbb492ee2f8f5dfee52f3842", "v": "2号"}
 {"k": "Reserve|66f9c6c5b672ee16deeef6e4503cb4bc", "v": "储备"}
 {"k": "Team Assistant|b868ad9e1473b59640853e9658dc8a31", "v": "小组助理"}
@@ -9735,7 +9735,7 @@
 {"k": "Bookkeeper|fedd1144ac8607ea8cdcaabbd027fe6f", "v": "簿记员"}
 {"k": "Barrister|a13871d18005d4cdb0d728f414cf9f18", "v": "大律师"}
 {"k": "Actor|1cc84619677de81ee6e44149845270a3", "v": "演员"}
-{"k": "Sponsor Liaison|7c28efe39884bb2b3fcb3a59c4e143e4", "v": "申办者联络"}
+{"k": "Sponsor Liaison|7c28efe39884bb2b3fcb3a59c4e143e4", "v": "赞助商联络"}
 {"k": "Journalist|d7e422848dbcb92b3aaff8545b14ad3a", "v": "记者"}
 {"k": "Light Rain|8a0d23e8e6840b88264b1c66e1bdb7e0", "v": "小雨"}
 {"k": "Medium Rain|6ab55ba5832bc8e7f599a90ff078ca2c", "v": "中雨"}
@@ -9816,7 +9816,7 @@
 {"k": "Sector 3|9d25dcb824e72bcede1ab3e3b38c9d2d", "v": "计时段3"}
 {"k": "Sec 3|8f4128b3d5d222a68c54cf45b2196ae6", "v": "第3节"}
 {"k": "Objectives|d03cbf063b0125881276987e9e53b79c", "v": "目标"}
-{"k": "Sponsor Objectives|a6cbf0680c518e4422624688ff59ad9f", "v": "申办者目标"}
+{"k": "Sponsor Objectives|a6cbf0680c518e4422624688ff59ad9f", "v": "赞助商目标"}
 {"k": "Info|4059b0251f66a18cb56f544728796875", "v": "信息"}
 {"k": "Primary Objective|ac7d832fa50765f2febd34cef059832f", "v": "主要目的"}
 {"k": "Get a car in {SponsorTargetPosition} or better|4c8ca502e54b52420627b349e8d06061", "v": "在{SponsorTargetPosition}或更好的条件下获得汽车"}
@@ -9988,7 +9988,7 @@
 {"k": "Slots|f573ad6f99732daf89b2f9dd79ba77e0", "v": "槽"}
 {"k": "Your cars have six different sponsorship slots, which defines where their logos will appear on the car.\n\nWhen you sign a deal with a sponsor, they will specify which slots they want, and some sponsorship deals can use up multiple slots. \n\nA single sponsor who wants all 6 slots may be easier to manage - but will you get the best deal that way?|0f8fad5f4029a451907e742d1ba39bd5", "v": "您的汽车有六个不同的赞助商位置，这定义了它们的徽标将在汽车上显示的位置。\n\n当您与赞助商签订协议时，他们将指定他们想要的位置，并且某些赞助协议可能会占用多个位置。\n\n想要所有6个位置的单个赞助商可能更容易管理-但这样您会获得最佳交易吗？"}
 {"k": "Keeping Sponsors Happy|3dd38bd8f1495e330516fcbb8ea5a82b", "v": "让赞助商满意"}
-{"k": "The main way to keep the sponsors happy is by taking them to the races, and pampering them with great hospitality. When you are leaving to go to a race, you will be able to choose which sponsor to take.\n\nYour race performances are also a big contributor to sponsor happiness, so winning races will always help to keep people happy!\n\nAnother way to improve their happiness is by performing well in the media. Certain answers in media interviews can increase sponsor happiness.|38e828fb6fad0368f166343275f6b299", "v": "让赞助商满意的主要方法是带他们去看比赛，并给予他们热情的款待。当您离开去看比赛时，您可以选择带哪个赞助商。\n\n您的比赛表现也是赞助商满意的重要因素，所以赢得比赛总是有助于让人们满意！\n\n另一种提高赞助商幸福感的方法是在媒体上表现出色。媒体采访中的某些回答可以提高赞助商的幸福感。"}
+{"k": "The main way to keep the sponsors happy is by taking them to the races, and pampering them with great hospitality. When you are leaving to go to a race, you will be able to choose which sponsor to take.\n\nYour race performances are also a big contributor to sponsor happiness, so winning races will always help to keep people happy!\n\nAnother way to improve their happiness is by performing well in the media. Certain answers in media interviews can increase sponsor happiness.|38e828fb6fad0368f166343275f6b299", "v": "让赞助商满意的主要方法是带他们去看比赛，并给予热情的款待。当您离开去看比赛时，您可以选择带哪个赞助商。\n\n您的比赛表现也是影响赞助商满意度的重要因素，所以赢得比赛总是有助于让赞助商满意！\n\n另一种提高赞助商满意度的方法是在媒体上表现出色。媒体采访中的某些回答可以提高赞助商的满意度。"}
 {"k": "Your team has a marketability rating, which shows how attractive it is to sponsors.\n\nBeing able to attract better sponsors means that you'll be able to make more cash!\n\nYou can increase your team's marketability by signing well-known drivers and, of course, by winning races!|0c5529de88c898a8c2cb06c948aad1ee", "v": "您的车队具有市场化评级，这显示了它对赞助商的吸引力。\n\n能够吸引更好的赞助商意味着您将能够赚取更多的现金！\n\n您可以通过签约知名车手来提高车队的市场化，当然，还可以通过赢得比赛！"}
 {"k": "Finding New Sponsors|fb6a1b7141613dee1f03252ce213f779", "v": "寻找新赞助商"}
 {"k": "If you want to find new sponsors, click on the 'Search for Sponsors' button. \n\nIf you have any empty sponsor slots, you can also click on the 'Add Sponsor' button within that slot.\n\nThis will show you a long list of available sponsors.\n\nClicking on one of these entries will then allow you to enter negotiations with that sponsor.|3c438cdd82bafbf4efc1b1d05b5356e8", "v": "如果您要查找新的赞助商，请单击“搜索赞助商”按钮。\n\n如果您有任何空的赞助商位置，您也可以单击该位置中的“添加赞助商”按钮。\n\n这将向您显示一长串可用赞助商。\n\n单击其中一个条目将允许您与该赞助商进行谈判。"}
@@ -10175,8 +10175,8 @@
 {"k": "Back Home|781d1e6ae818bdef4e5f9028d0e307a8", "v": "回家"}
 {"k": "Welcome back to your base of operations!\n\nThis is where you'll develop your car, sign new drivers, and manage everything that goes into your efforts at the race weekend!|8cc4a9dac3a0532973980b5aeb5052f7", "v": "欢迎回到您的运营基地！\n\n在这里，您将开发赛车、签约新车手，并管理周末比赛中的所有工作！"}
 {"k": "Key People|6137c5b64f98d46c3c4d4088c650ac8e", "v": "关键人物"}
-{"k": "This side of the screen shows you an overview of your drivers as well as your Chairman's Happiness level.\n\nTip: You can roll over your drivers' icons to see an overview of their stats.|e717bccc930dcd7fb983088e108a0529", "v": "屏幕的这一侧将向您显示您的驾驶员以及主席的幸福程度的概览。\n\n提示：您可以将鼠标指针置于驾驶员的图标上方以查看其统计数据的概览。"}
-{"k": "If the Chairman's happiness reaches rock bottom, you might find yourself out of a job!\n\nKeep your Chairman happy, on the other hand, and you may have a little more money to spend…|a40d9f7203ee3919406044facf71aa38", "v": "如果董事长的幸福感降到最低点，您可能会失业！\n\n另一方面，让您的董事长开心，您可能会有更多的钱可以花."}
+{"k": "This side of the screen shows you an overview of your drivers as well as your Chairman's Happiness level.\n\nTip: You can roll over your drivers' icons to see an overview of their stats.|e717bccc930dcd7fb983088e108a0529", "v": "屏幕这一侧会显示车手和董事长满意度的概览。\n\n提示：您可以将鼠标指针置于车手图标上方，查看其统计数据概览。"}
+{"k": "If the Chairman's happiness reaches rock bottom, you might find yourself out of a job!\n\nKeep your Chairman happy, on the other hand, and you may have a little more money to spend…|a40d9f7203ee3919406044facf71aa38", "v": "如果董事长的满意度降到最低点，您可能会失业！\n\n另一方面，让董事长满意，您可能会有更多的钱可以花。"}
 {"k": "Team Stats|eae82e232a32845200e563368d2227d4", "v": "团队统计"}
 {"k": "This graph shows you where your team stands in relation to the rest of the teams in the Championship.\n\nIf a bar reaches the top of the graph, it means that your  team is the best in that area!\n\nGetting these bars up to the top is not everything, but it will give you the best chance of success come race day.|8bfa5b0ba895a746e87fbb9e474dc064", "v": "此图表显示您的车队在锦标赛中相对于其他车队所处的位置。\n\n如果某个栏达到图表的顶部，则意味着您的车队是该领域的最佳车队！\n\n将这些栏提高到顶部并不代表一切，但它将为您在比赛当天提供最佳的成功机会。"}
 {"k": "Roll Over Bars|8ced023d17782f6a37a602c4e5b77bd1", "v": "翻转杆"}
@@ -10526,8 +10526,8 @@
 {"k": "This shows how many of your unlocked slots you have selected components for. It is advised to fill them all.|bcd8704af173c9aeabccde9c0ba08b30", "v": "这会显示您已选取元件的未锁定插槽数目。建议您将它们全部填满。"}
 {"k": "Unlike the other components which are randomised this column shows special components your designer knows. Some designers will have interesting and possibly even unique components.|887ef26eb66c5ce44b0d5c83dcd8d26b", "v": "与其他随机化的组件不同，这一栏展示了你的设计师所知道的特殊组件。一些设计师会有有趣的甚至可能是独特的组件。"}
 {"k": "This shows your team's overall marketability. This is made up of both the team's and the two race drivers. The higher your marketability, the more likely you are to get top sponsor deals.|213d972df34865c7b931013856e6db59", "v": "这显示了你的车队的整体可销售性。这是由车队和两名车手组成的。你的可销售性越高，你就越有可能得到顶级赞助商的交易。"}
-{"k": "Sponsor Appeal|ac5c48483f64fbce1d510c6b86827463", "v": "赞助商申诉"}
-{"k": "Based on your marketability, your Sponsor Appeal level shows the highest prestige of sponsor deals you can be offered.\n\nBuilding a Helipad in the HQ will unlock five star sponsors.|4052735ee59ddb31ebcdecb65d92fcb7", "v": "根据您的适销性，您的赞助商上诉级别将显示您可以获得的赞助商交易的最高声望。\n\n在总部建造直升机停机坪将解锁星星赞助商。"}
+{"k": "Sponsor Appeal|ac5c48483f64fbce1d510c6b86827463", "v": "赞助商吸引力"}
+{"k": "Based on your marketability, your Sponsor Appeal level shows the highest prestige of sponsor deals you can be offered.\n\nBuilding a Helipad in the HQ will unlock five star sponsors.|4052735ee59ddb31ebcdecb65d92fcb7", "v": "根据你的市场号召力，赞助商吸引力等级显示你能获得最高级别的赞助合同。\n\n在总部建造直升机停机坪将解锁五星级赞助商。"}
 {"k": "Race Bonuses|9b2fcedb33e5bb2808e10381f915b34c", "v": "比赛奖金"}
 {"k": "These three slots are for sponsors who offer Race Bonuses. Each race you will be able to pick one sponsor's bonus objective. If you manage to hit the bonus you will win the money!|6b83e066e6d9bad8cf82d0d5c506ad8b", "v": "这三个位置是为提供比赛奖金的赞助商准备的。每场比赛您都可以选择一个赞助商的奖金目标。如果您成功达到奖金目标，您将赢得奖金！"}
 {"k": "These three sponsor slots are for offering Fixed Payments. These sponsors will pay the specified amount after each race, regardless of the result.|f46d559b8cfd7351d2125c8a3e35b032", "v": "这三个赞助商位置是提供固定付款。这些赞助商将支付指定的数额后，每场比赛，无论结果。"}

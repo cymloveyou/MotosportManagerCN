@@ -6,9 +6,9 @@
 
 ## 未发布（2026-12-28）
 
-截图反馈的界面术语修订，共修改 **71 条 / 66 条独立文本**。
+截图反馈的界面术语与 F1 中文术语修订，累计修改 **169 条 / 147 条独立文本**。
 
-**界面与术语**
+**首批修订（71 条 / 66 条独立文本）**
 
 - 轮胎：`Slicks`→光头胎、`Wets`→雨胎。
 - 比赛数据：`Sectors/Sector`→计时段、`Stops`→进站次数、`Leader`→领先者、
@@ -18,14 +18,29 @@
   `Gap To Leader (Graph)`→与领先者差距（图）、`Track Water`→赛道积水、
   `Track Rubber`→赛道橡胶、`Rank`→排名。
 - 进站与目标：`Pitlane Time`→维修区通道用时、`Mini Tyre History`→轮胎记录简表、
-  `Paused`→已暂停、`Breakdown`→耗时明细/明细、`Off Target`→偏离目标、
-  `On Target`→符合目标、`Sponsor Objective`→赞助商目标。
+  `Paused`→已暂停、`Breakdown`→耗时明细/明细、`Off Target`→未达标、
+  `On Target`→达标、`Sponsor Objective`→赞助商目标。
 - 其他：`Create New Team`→创建新车队，并重写创建车队说明、进站人数规则说明等长句。
+
+**第二批修订（100 条 / 83 条独立文本）**
+
+- 经理与员工：`Player`→经理、`Player Stats`→经理统计、`Chairman's Happiness`→董事长满意度、
+  `Happiness`→满意度、`Team Player`→团队合作者、`Free Agent`→待业车手。
+- 赛车零件：`Spec Gearboxes` 等 `Spec` 系列统一译为“统一规格…”；
+  `Fit Parts`→安装零件、`The breakdown of your team.`→你的车队概况。
+- 对比与车队管理：`Compare Driver`→对比车手、`Compare Designer`→对比设计师、
+  `Compare Mechanic`→对比技师、`Renew Contact`→续签合同、`Fire`→解雇、`Number 1`→1号。
+- 比赛数据与进站：`Points`→积分、`Total`→总计、`F Jack/R Jack`→前/后千斤顶、
+  `Mistake Chance`→失误率、`Fixing`→维修、`Fuel Burn`→燃油消耗、
+  `{WeeksUntilRace} Days...` 改为“距离{CircuitName}大奖赛开始还有{WeeksUntilRace}天”。
+- 赞助与事件：`Sponsor Appeal`→赞助商吸引力、`Slot 1–6`→赞助位1–6、`Home Bonus`→主场奖金、
+  `None`→无、`Dilemmas/Dilemma`→两难事件；`GMA` 统一保留缩写。
+- 其他长句：统一 `Spec` 文章、目标倒计时与赞助商说明的译法。
 
 **源码**
 
-- 同步更新 `trans/zh_cache.jsonl`（66 条译文）与 `tools/glossary.py`
-  （2 条按词条 ID 覆盖的 `Breakdown` 译文，区分进站耗时明细与一般数据明细）。
+- 同步更新 `trans/zh_cache.jsonl` 与 `tools/glossary.py`（两批合计 169 条词条、
+  147 条独立文本；流水线重建结果与已安装补丁的 14 张本地化表逐行一致）。
 
 ---
 
