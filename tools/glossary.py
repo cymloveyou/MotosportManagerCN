@@ -693,6 +693,25 @@ ID_MAP = {
     'PSG_10010791': '意大利语',
 }
 
+# ---- 术语审查修订：F1 术语、排名序数词、抓地力/配速等（2026-12-28） ----
+EXACT.update({
+    '21st': '第21',
+    'Argghhh! [Censored by GMA]!!': '啊啊啊！[被 GMA 删除]！！',
+    'Change Stint Type': '更改跑圈类型',
+    'DILEMMA': '两难问题',
+    'Dilemma': '两难问题',
+    'Dilemma Resolved': '两难问题已解决',
+    'Dilemmas': '两难问题',
+    'Need a Reserve Driver': '需要一名储备车手',
+    'Previous Stint': '上一段跑圈',
+    'Reserve Driver': '储备车手',
+    'Resolution': '清晰度',
+    'Scrutineering': '车检',
+    'Stints': '各段跑圈',
+    'Struggling with understeer': '转向不足，难以操控',
+    'Whiplash': '颈部扭伤',
+})
+
 _pairs = sorted(EXACT.items(), key=lambda kv: -len(kv[0]))
 
 
