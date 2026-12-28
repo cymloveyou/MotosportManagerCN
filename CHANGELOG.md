@@ -4,6 +4,40 @@
 
 ---
 
+## v1.1（2026-12-28）
+
+术语审查与显示修正，累计修改 **921 条**本地化词条（873 条独立文本）。
+
+**F1 与赛道术语**
+
+- 统一深度 F1 术语：Pole→杆位、Pit Crew→进站团队、Pit Lane/Pits→维修区通道/维修区、
+  Pitwall→维修区指挥墙、Tyre Compound→轮胎配方、Intermediate→半雨胎、Wet→雨胎、
+  Slick→光头胎、Safety Car→安全车、Steward→赛事干事、Scrutineering→车检、
+  Drive-Through Penalty→通过维修区罚时、Stop-Go Penalty→停站罚时、Retired→退赛、
+  Nose→鼻锥、Front Wing→前翼、Rear Wing→尾翼、Chassis→底盘、Floor→底板、
+  ERS→ERS（能量回收）、Setup→调校、Stint→一段跑圈、Team Principal→车队领队、
+  Reserve Driver→储备车手、Qualifying→排位赛、Practice→练习赛、
+  Brake Bias→刹车平衡、Launch Control→起步控制、Pit Exit→维修区出口、
+  Pit Stacking→双车排队进站、Pit Ranking→进站排名、Blue Flag→蓝旗 等。
+- 修正典型误译：安全赛车/物理安全车→安全车/实体安全车、化合物→轮胎配方、
+  免下车服务罚款→通过维修区罚时、停走处罚→停站罚时、机箱→底盘、
+  综合楼/楼面→底板、高级地球资源卫星→ERS、发射控制→起步控制、
+  跨接起动→抢跑、离轨限制→赛道限制、剧透→尾翼/扰流板等。
+
+**UI 与显示修正**
+
+- 排名序数词 `1st`–`100th` 全部统一为“第1”–“第100”，修复原机翻的
+  “月1”“月5”“45次”“60岁”“21 日”等错误。
+- `Track Grip` 由“跟踪夹点”改为“赛道抓地力”；`PACE` 由“步伐”改为“配速”。
+- 修正原 v1.0 中 5 个字体缺字词条（如“两难抉择”“分辨率”等），中文用字全部可正常显示。
+
+**源码**
+
+- 同步更新 `trans/zh_cache.jsonl`（873 条译文）与 `tools/glossary.py`（15 条整句覆盖），
+  流水线重建结果与已安装补丁的 14 张本地化表逐行一致。
+
+---
+
 ## v1.0（2026-10-12）
 
 首个完整版本。
