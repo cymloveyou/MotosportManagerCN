@@ -3,7 +3,7 @@
     python scripts/make_installer.py    # 先生成 .bat
     python scripts/package_release.py   # 再打包
 
-产物：``dist/MM-Chinese-Patch-v1.0.zip``，解压后是一层文件夹，里面是
+产物：``dist/MM-Chinese-Patch-v1.01.zip``，解压后是一层文件夹，里面是
 ``安装汉化.bat`` / ``卸载还原.bat`` / ``resources.assets`` / ``说明.md``。
 
 顺便会写一份 ``dist/补丁信息.json``，把版本、MD5、覆盖率这些发布时要写进
@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from mmcore import GAME, DIST, INSTALLER, DOCS, setup_console
 import glossary
 
-VERSION = 'v1.0'
+VERSION = 'v1.01'
 FOLDER = '简体中文汉化'          # zip 解压出来的那一层文件夹名
 ZIP_NAME = 'MM-Chinese-Patch-%s.zip' % VERSION
 
