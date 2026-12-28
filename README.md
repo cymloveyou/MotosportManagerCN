@@ -7,6 +7,9 @@
 把《Motorsport Manager》的界面、邮件、新闻、采访、教程、推特、赛事解说等**全部文本**替换为简体中文，
 并重建了游戏内的 TextMesh Pro 位图字体，让中文能正常显示。
 
+> 本仓库 fork 自 [jerryshell/mm-cn](https://github.com/jerryshell/mm-cn)，感谢原作者的完整翻译与工具链。
+> v1.01 的术语与显示修订由本仓库维护。
+
 补丁本体是一个 `resources.assets` 文件，直接覆盖即可，**不需要改任何语言设置**。
 
 **[下载补丁](../../releases)** ｜ [安装说明](installer/说明.md) ｜ [技术说明](docs/技术说明.md) ｜ [贡献指南](docs/贡献指南.md)
